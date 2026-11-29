@@ -1,0 +1,41 @@
+Fecha: 2026-11-27
+Rama: prod4km
+Tarea: repeticion Caso 1 con binario PHASE4_ETAPA3 (sufijo _rebin)
+
+PASO DONDE SE DETIENE: Paso 7 (comparacion numerica contra REF).
+
+No se hizo commit. No se arranco el Caso 3. No se modificaron los REF.
+No se aplico ninguna correccion ni se descarto ningun archivo.
+
+Estado previo (todo OK hasta el Paso 6):
+  - Paso 0: hashes wrf.exe/real.exe coinciden con los esperados.
+  - Paso 1: namelists identicos a REF salvo history_outname (ruta _rebin, autorizada).
+  - Paso 2: OBS_DOMAIN101 byte-idantico a REF (sha256 4111e3eb...3386).
+  - Paso 3: real.exe OK; wrfbdy_d01 IGUAL a REF; wrfinput_d01 DIFIERE (anotado).
+  - Paso 4/5: control y nudged terminaron con 'SUCCESS COMPLETE WRF', 37 wrfouts cada uno;
+    XTIME max=720, ultima CALL IN4DOB en XTIME=720, sin lecturas de obs posteriores.
+  - Paso 6: validacion +1..+24 h returncode=0; protocolo temporal adaptado returncode=0
+    (original returncode=1, fallo conocido en T4); alturas de estaciones generadas.
+
+Fallo exacto del Paso 7 (/tmp/opencode/rebin_compare.py):
+  OSError: [Errno -101] NetCDF: HDF error:
+  '.../caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-30_19:00:00'
+
+Diagnostico de solo lectura:
+  - El archivo existe y tiene tamano normal (32.649.797 bytes), tipo 'Hierarchical Data Format (version 5)'.
+  - No se puede abrir con netCDF4 ni con HDF5_USE_FILE_LOCKING=FALSE.
+  - h5dump -H termina con 'h5dump error: internal error (file h5dump.c:line 1543)'.
+  - Los 37 wrfouts de REF/control, REF/nudged y _rebin/control se abren correctamente.
+  - En _rebin/nudged hay 5 archivos ilegibles, consecutivos:
+      2026-07-30_19:00:00 (32.649.797 B)
+      2026-07-30_20:00:00
+      2026-07-30_21:00:00
+      2026-07-30_22:00:00
+      2026-07-30_23:00:00
+    Los otros 32 se abren bien.
+  - El monitor de nudged solo verificaba sanidad del primer y ultimo wrfout, por eso no detecto el problema;
+    ambos estaban bien.
+
+Consecuencia: no es posible calcular la tabla completa de diferencias max/RMSE ni el informe final
+REPETICION_BINARIO.md sin esos cinco archivos. Se solicita instruccion antes de cualquier correction
+(repetir el brazo nudged en un directorio nuevo, reintentar la comparacion omitiendo archivos, u otra).

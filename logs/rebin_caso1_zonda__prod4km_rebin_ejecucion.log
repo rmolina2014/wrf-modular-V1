@@ -1,0 +1,408 @@
+=== INICIO 2026-11-27T07:25:56-03:00 caso1_zonda__prod4km_rebin ===
+REF=/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km
+X=/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km__rebin
+ERROR: no existe X (debe crearse antes con los namelists)
+=== INICIO 2026-11-27T07:26:23-03:00 caso1_zonda__prod4km_rebin ===
+REF=/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km
+X=/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin
+PASO 2 OK: OBS y met_em copiados; OBS_IGUAL=4111e3ebc7bbfc53a0849bce922002f1e37d7e7bd6e455980ee7f5e74d2f3386
+control: ignoradas las lineas history_outname (ruta obligatoria _rebin)
+control: resto del namelist identico = True
+nudged: ignoradas las lineas history_outname (ruta obligatoria _rebin)
+nudged: resto del namelist identico = True
+namelist.wps identico = True
+{"etiqueta": "real", "comando": "./real.exe", "cwd": "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/real", "inicio": "2026-11-27 07:26:24", "fin": "2026-11-27 07:26:30", "elapsed_wall_s": 6.01, "user_s": 5.41, "system_s": 0.4, "maximum_resident_set_size_kbytes": 902092, "exit_status": 0, "terminado_por_senal": null, "cortado_por": null}
+OK /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/real/real_manifest.json status=OK wrfinput=29636055 wrfbdy=43491098
+real.exe nuevo: /home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/real.exe
+wrfinput_d01:
+  cmp=DIFIERE (anotado, no bloqueante)
+d8512e014125bc9e47c376abd32a15331cbecdf66073f666564611ebc9fcad2f  /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km/real/wrfinput_d01
+5a3467a97be5cc765313254d9daca9b681de2c63bd534cebc5a2a8ec5301a674  /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/real/wrfinput_d01
+wrfbdy_d01:
+  cmp=IGUAL
+24ec1e93c6361f367e5c1033559f1eb6f3d939528b3843aa93769d722a95776b  /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km/real/wrfbdy_d01
+24ec1e93c6361f367e5c1033559f1eb6f3d939528b3843aa93769d722a95776b  /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/real/wrfbdy_d01
+PASO 4 OK: real.exe nuevo, wrfinput/wrfbdy copiados a ambos brazos
+=== LANZANDO control 2026-11-27T07:26:30-03:00 ===
+2026-11-27T07:26:30 control: preparado (binario=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/wrf.exe, tablas=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/test/em_real)
+2026-11-27T07:26:30 control: lanzado con ./wrf.exe (1 tarea, OMP=1)
+=== REANUDACION FINAL CASO 1 2026-11-27T07:40:05-03:00 ===
+2026-11-27T10:26:04 control: time file: {'etiqueta': 'control', 'comando': './wrf.exe', 'cwd': '/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control', 'inicio': '2026-11-27 07:26:30', 'fin': '2026-11-27 10:25:44', 'elapsed_wall_s': 10753.13, 'user_s': 10428.26, 'system_s': 323.3, 'maximum_resident_set_size_kbytes': 1381096, 'exit_status': 0, 'terminado_por_senal': None, 'cortado_por': None}
+2026-11-27T10:26:05 control: OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control_manifest_detalle_rebin.json
+2026-11-27T10:26:05 control: limpieza de symlinks/tablas generadas OK
+=== LANZANDO nudged 2026-11-27T10:26:05-03:00 ===
+2026-11-27T10:26:05 nudged: preparado (binario=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/wrf.exe, tablas=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/test/em_real)
+2026-11-27T10:26:05 nudged: lanzado con ./wrf.exe (1 tarea, OMP=1)
+CONTROL VERIFICADO: success, 37 wrfouts, monitor completado
+=== LANZANDO nudged 2026-11-27T10:26:05-03:00 ===
+2026-11-27T10:26:06 nudged: preparado (binario=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/wrf.exe, tablas=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/test/em_real)
+2026-11-27T10:26:06 nudged: lanzado con ./wrf.exe (1 tarea, OMP=1)
+2026-11-27T13:44:08 nudged: time file: {'etiqueta': 'nudged', 'comando': './wrf.exe', 'cwd': '/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged', 'inicio': '2026-11-27 10:26:05', 'fin': '2026-11-27 13:44:01', 'elapsed_wall_s': 11876.82, 'user_s': 11509.72, 'system_s': 366.02, 'maximum_resident_set_size_kbytes': 1421416, 'exit_status': 0, 'terminado_por_senal': None, 'cortado_por': None}
+2026-11-27T13:44:08 nudged: OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged_manifest_detalle_rebin.json
+2026-11-27T13:44:08 nudged: limpieza de symlinks/tablas generadas OK
+PASO 5 OK: control y nudged completos
+2026-11-27T13:44:09 nudged: time file: {'etiqueta': 'nudged', 'comando': './wrf.exe', 'cwd': '/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged', 'inicio': '2026-11-27 10:26:05', 'fin': '2026-11-27 13:44:01', 'elapsed_wall_s': 11876.82, 'user_s': 11509.72, 'system_s': 366.02, 'maximum_resident_set_size_kbytes': 1421416, 'exit_status': 0, 'terminado_por_senal': None, 'cortado_por': None}
+2026-11-27T13:44:09 nudged: OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged_manifest_detalle_rebin.json
+2026-11-27T13:44:09 nudged: limpieza de symlinks/tablas generadas OK
+PASO 5 OK: control y nudged completos
+=== VALIDACION 2026-11-27T13:44:09-03:00 ===
+{
+  "caso": "caso1_zonda__prod4km_rebin",
+  "fin": "2026-11-27T13:44:46",
+  "validacion": {
+    "returncode": 0,
+    "stdout": "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/informes/validacion_stdout.log"
+  },
+  "protocolo_temporal": {
+    "returncode": 0,
+    "stdout": "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/informes/protocolo_temporal_adaptado.txt",
+    "verificador": "/tmp/opencode/verifica_protocolo_temporal_adaptado.py",
+    "script_original": {
+      "returncode": 1,
+      "stdout": "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/informes/protocolo_temporal.txt"
+    }
+  },
+  "nudging_xtime": {
+    "xtime_min": 0.0,
+    "xtime_max": 720.0,
+    "lineas_obs_nudging_o_in4dob": 5898,
+    "ultima_linea": "****** CALL IN4DOB AT KTAU =  2880 AND XTIME =     720.00:  NSTA =      96 ******",
+    "ultimo_xtime_call_in4dob": 720.0,
+    "sin_lecturas_obs_despues": true,
+    "fdda_end_esperado": 720.0,
+    "ok": true
+  },
+  "resultado": "completado"
+}
+PASO 6 OK: validacion y protocolo temporal
+{
+  "caso": "caso1_zonda__prod4km_rebin",
+  "fin": "2026-11-27T13:44:47",
+  "validacion": {
+    "returncode": 0,
+    "stdout": "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/informes/validacion_stdout.log"
+  },
+  "protocolo_temporal": {
+    "returncode": 0,
+    "stdout": "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/informes/protocolo_temporal_adaptado.txt",
+    "verificador": "/tmp/opencode/verifica_protocolo_temporal_adaptado.py",
+    "script_original": {
+      "returncode": 1,
+      "stdout": "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/informes/protocolo_temporal.txt"
+    }
+  },
+  "nudging_xtime": {
+    "xtime_min": 0.0,
+    "xtime_max": 720.0,
+    "lineas_obs_nudging_o_in4dob": 5898,
+    "ultima_linea": "****** CALL IN4DOB AT KTAU =  2880 AND XTIME =     720.00:  NSTA =      96 ******",
+    "ultimo_xtime_call_in4dob": 720.0,
+    "sin_lecturas_obs_despues": true,
+    "fdda_end_esperado": 720.0,
+    "ok": true
+  },
+  "resultado": "completado"
+}
+[
+  {
+    "estacion": "INTA_POCITO",
+    "rol": "asimilacion",
+    "lat_real": -31.65,
+    "lon_real": -68.5833,
+    "elev_real_m": 615,
+    "i_vecino": 90,
+    "j_vecino": 84,
+    "lat_modelo": -31.65778,
+    "lon_modelo": -68.56653,
+    "dist_vecino_m": 1807.7,
+    "hgt_modelo_vecino_m": 596.4,
+    "delta_vecino_m": -18.6,
+    "hgt_modelo_interp_m": 644.8,
+    "delta_interp_m": 29.8,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "ULLUM_EMBALSE",
+    "rol": "evaluacion",
+    "lat_real": -31.4667,
+    "lon_real": -68.6667,
+    "elev_real_m": 768,
+    "i_vecino": 88,
+    "j_vecino": 89,
+    "lat_modelo": -31.47842,
+    "lon_modelo": -68.65256,
+    "dist_vecino_m": 1870.4,
+    "hgt_modelo_vecino_m": 788.7,
+    "delta_vecino_m": 20.7,
+    "hgt_modelo_interp_m": 790.1,
+    "delta_interp_m": 22.1,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "ECOHUMUS",
+    "rol": "asimilacion",
+    "lat_real": -31.65,
+    "lon_real": -68.3,
+    "elev_real_m": 600,
+    "i_vecino": 96,
+    "j_vecino": 84,
+    "lat_modelo": -31.65585,
+    "lon_modelo": -68.31296,
+    "dist_vecino_m": 1388.3,
+    "hgt_modelo_vecino_m": 576.6,
+    "delta_vecino_m": -23.4,
+    "hgt_modelo_interp_m": 577.0,
+    "delta_interp_m": -23.0,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "PUNTA_NEGRA",
+    "rol": "asimilacion",
+    "lat_real": -31.5192,
+    "lon_real": -68.8178,
+    "elev_real_m": 800,
+    "i_vecino": 84,
+    "j_vecino": 88,
+    "lat_modelo": -31.51531,
+    "lon_modelo": -68.82104,
+    "dist_vecino_m": 530.6,
+    "hgt_modelo_vecino_m": 1038.9,
+    "delta_vecino_m": 238.9,
+    "hgt_modelo_interp_m": 1043.5,
+    "delta_interp_m": 243.5,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "INTA_SANMARTIN",
+    "rol": "evaluacion",
+    "lat_real": -31.5,
+    "lon_real": -68.25,
+    "elev_real_m": 600,
+    "i_vecino": 98,
+    "j_vecino": 88,
+    "lat_modelo": -31.5112,
+    "lon_modelo": -68.23026,
+    "dist_vecino_m": 2248.1,
+    "hgt_modelo_vecino_m": 889.2,
+    "delta_vecino_m": 289.2,
+    "hgt_modelo_interp_m": 720.7,
+    "delta_interp_m": 120.7,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "VALLE_FERTIL",
+    "rol": "asimilacion",
+    "lat_real": -30.6335,
+    "lon_real": -67.4682,
+    "elev_real_m": 900,
+    "i_vecino": 116,
+    "j_vecino": 112,
+    "lat_modelo": -30.63861,
+    "lon_modelo": -67.48853,
+    "dist_vecino_m": 2026.0,
+    "hgt_modelo_vecino_m": 981.3,
+    "delta_vecino_m": 81.3,
+    "hgt_modelo_interp_m": 926.7,
+    "delta_interp_m": 26.7,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "CUESTA_Viento",
+    "rol": "asimilacion",
+    "lat_real": -30.1833,
+    "lon_real": -69.0667,
+    "elev_real_m": 1530,
+    "i_vecino": 78,
+    "j_vecino": 125,
+    "lat_modelo": -30.18511,
+    "lon_modelo": -69.07925,
+    "dist_vecino_m": 1223.4,
+    "hgt_modelo_vecino_m": 1557.6,
+    "delta_vecino_m": 27.6,
+    "hgt_modelo_interp_m": 1576.4,
+    "delta_interp_m": 46.4,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "CARACOLES",
+    "rol": "evaluacion",
+    "lat_real": -31.5194,
+    "lon_real": -68.9851,
+    "elev_real_m": 942,
+    "i_vecino": 80,
+    "j_vecino": 88,
+    "lat_modelo": -31.516,
+    "lon_modelo": -68.98987,
+    "dist_vecino_m": 589.6,
+    "hgt_modelo_vecino_m": 1314.6,
+    "delta_vecino_m": 372.6,
+    "hgt_modelo_interp_m": 1328.2,
+    "delta_interp_m": 386.2,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  }
+]
+OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/informes/PASO5_alturas_estaciones.csv
+=== ALTURAS 2026-11-27T13:44:47-03:00 ===
+PASO 7 OK: alturas de estaciones
+[
+  {
+    "estacion": "INTA_POCITO",
+    "rol": "asimilacion",
+    "lat_real": -31.65,
+    "lon_real": -68.5833,
+    "elev_real_m": 615,
+    "i_vecino": 90,
+    "j_vecino": 84,
+    "lat_modelo": -31.65778,
+    "lon_modelo": -68.56653,
+    "dist_vecino_m": 1807.7,
+    "hgt_modelo_vecino_m": 596.4,
+    "delta_vecino_m": -18.6,
+    "hgt_modelo_interp_m": 644.8,
+    "delta_interp_m": 29.8,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "ULLUM_EMBALSE",
+    "rol": "evaluacion",
+    "lat_real": -31.4667,
+    "lon_real": -68.6667,
+    "elev_real_m": 768,
+    "i_vecino": 88,
+    "j_vecino": 89,
+    "lat_modelo": -31.47842,
+    "lon_modelo": -68.65256,
+    "dist_vecino_m": 1870.4,
+    "hgt_modelo_vecino_m": 788.7,
+    "delta_vecino_m": 20.7,
+    "hgt_modelo_interp_m": 790.1,
+    "delta_interp_m": 22.1,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "ECOHUMUS",
+    "rol": "asimilacion",
+    "lat_real": -31.65,
+    "lon_real": -68.3,
+    "elev_real_m": 600,
+    "i_vecino": 96,
+    "j_vecino": 84,
+    "lat_modelo": -31.65585,
+    "lon_modelo": -68.31296,
+    "dist_vecino_m": 1388.3,
+    "hgt_modelo_vecino_m": 576.6,
+    "delta_vecino_m": -23.4,
+    "hgt_modelo_interp_m": 577.0,
+    "delta_interp_m": -23.0,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "PUNTA_NEGRA",
+    "rol": "asimilacion",
+    "lat_real": -31.5192,
+    "lon_real": -68.8178,
+    "elev_real_m": 800,
+    "i_vecino": 84,
+    "j_vecino": 88,
+    "lat_modelo": -31.51531,
+    "lon_modelo": -68.82104,
+    "dist_vecino_m": 530.6,
+    "hgt_modelo_vecino_m": 1038.9,
+    "delta_vecino_m": 238.9,
+    "hgt_modelo_interp_m": 1043.5,
+    "delta_interp_m": 243.5,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "INTA_SANMARTIN",
+    "rol": "evaluacion",
+    "lat_real": -31.5,
+    "lon_real": -68.25,
+    "elev_real_m": 600,
+    "i_vecino": 98,
+    "j_vecino": 88,
+    "lat_modelo": -31.5112,
+    "lon_modelo": -68.23026,
+    "dist_vecino_m": 2248.1,
+    "hgt_modelo_vecino_m": 889.2,
+    "delta_vecino_m": 289.2,
+    "hgt_modelo_interp_m": 720.7,
+    "delta_interp_m": 120.7,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "VALLE_FERTIL",
+    "rol": "asimilacion",
+    "lat_real": -30.6335,
+    "lon_real": -67.4682,
+    "elev_real_m": 900,
+    "i_vecino": 116,
+    "j_vecino": 112,
+    "lat_modelo": -30.63861,
+    "lon_modelo": -67.48853,
+    "dist_vecino_m": 2026.0,
+    "hgt_modelo_vecino_m": 981.3,
+    "delta_vecino_m": 81.3,
+    "hgt_modelo_interp_m": 926.7,
+    "delta_interp_m": 26.7,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "CUESTA_Viento",
+    "rol": "asimilacion",
+    "lat_real": -30.1833,
+    "lon_real": -69.0667,
+    "elev_real_m": 1530,
+    "i_vecino": 78,
+    "j_vecino": 125,
+    "lat_modelo": -30.18511,
+    "lon_modelo": -69.07925,
+    "dist_vecino_m": 1223.4,
+    "hgt_modelo_vecino_m": 1557.6,
+    "delta_vecino_m": 27.6,
+    "hgt_modelo_interp_m": 1576.4,
+    "delta_interp_m": 46.4,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "CARACOLES",
+    "rol": "evaluacion",
+    "lat_real": -31.5194,
+    "lon_real": -68.9851,
+    "elev_real_m": 942,
+    "i_vecino": 80,
+    "j_vecino": 88,
+    "lat_modelo": -31.516,
+    "lon_modelo": -68.98987,
+    "dist_vecino_m": 589.6,
+    "hgt_modelo_vecino_m": 1314.6,
+    "delta_vecino_m": 372.6,
+    "hgt_modelo_interp_m": 1328.2,
+    "delta_interp_m": 386.2,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  }
+]
+OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/informes/PASO5_alturas_estaciones.csv
+=== COMPARACION VS REF 2026-11-27T13:44:48-03:00 ===
+Traceback (most recent call last):
+  File "/tmp/opencode/rebin_compare.py", line 114, in <module>
+    main()
+  File "/tmp/opencode/rebin_compare.py", line 108, in main
+    compare_fields(a.ref.resolve(), a.case.resolve(), a.out_dir / "comparacion_vs_REF.txt")
+  File "/tmp/opencode/rebin_compare.py", line 37, in compare_fields
+    with Dataset(f) as a, Dataset(g) as b:
+                          ^^^^^^^^^^
+  File "src/netCDF4/_netCDF4.pyx", line 2463, in netCDF4._netCDF4.Dataset.__init__
+  File "src/netCDF4/_netCDF4.pyx", line 2026, in netCDF4._netCDF4._ensure_nc_success
+OSError: [Errno -101] NetCDF: HDF error: b'/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-30_19:00:00'
+Traceback (most recent call last):
+  File "/tmp/opencode/rebin_compare.py", line 114, in <module>
+    main()
+  File "/tmp/opencode/rebin_compare.py", line 108, in main
+    compare_fields(a.ref.resolve(), a.case.resolve(), a.out_dir / "comparacion_vs_REF.txt")
+  File "/tmp/opencode/rebin_compare.py", line 37, in compare_fields
+    with Dataset(f) as a, Dataset(g) as b:
+                          ^^^^^^^^^^
+  File "src/netCDF4/_netCDF4.pyx", line 2463, in netCDF4._netCDF4.Dataset.__init__
+  File "src/netCDF4/_netCDF4.pyx", line 2026, in netCDF4._netCDF4._ensure_nc_success
+OSError: [Errno -101] NetCDF: HDF error: b'/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-30_19:00:00'

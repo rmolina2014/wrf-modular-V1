@@ -1,0 +1,49 @@
+Fecha: 2026-11-27 13:45 -0300
+Rama: prod4km
+Tarea: repeticion Caso 1 con binario PHASE4_ETAPA3 (sufijo _rebin)
+
+PASO DONDE SE DETIENE: Paso 8 (comparacion numerica REF vs _rebin).
+No se hicieron commits ni push. No se lanzo Caso 2. No se corrigio nada.
+
+=== Lo que SI completo ===
+- Paso 2: OBS_DOMAIN101 hash 4111e3ebc7bbfc53a0849bce922002f1e37d7e7bd6e455980ee7f5e74d2f3386, igual a REF/nudged_manifest.json. met_em y geo_em copiados desde REF/wps sin regenerar.
+- Paso 3: namelists identicos a REF salvo history_outname (excepcion autorizada por el usuario).
+- Paso 4: real.exe nuevo; wrfbdy_d01 cmp=IGUAL con REF; wrfinput_d01 cmp=DIFIERE (anotado, no bloqueante).
+  real elapsed=6.01 s, RSS=902092 kB, exit=0, marcador REAL_EM presente.
+- Paso 5: control 10753.13 s y nudged 11876.82 s, ambos exit=0, 37 wrfouts cada uno, monitor "completado", SUCCESS COMPLETE WRF. MPI=1 proceso, 1x1 tiles, ./wrf.exe (igual que REF).
+- Paso 6: validacion +1..+24 returncode=0; protocolo adaptado returncode=0; original returncode=1 (fallo T4 conocido); ultima CALL IN4DOB en XTIME=720.00 sin lecturas posteriores.
+- Paso 7: PASO5_alturas_estaciones.csv generado.
+
+=== Fallo del Paso 8 ===
+Comando: /home/pgich/anaconda3/bin/python3 /tmp/opencode/rebin_compare.py --ref ...caso1_zonda__prod4km --case ...caso1_zonda__prod4km_rebin --out-dir .../informes
+
+Traceback:
+  File "/tmp/opencode/rebin_compare.py", line 37, in compare_fields
+    with Dataset(f) as a, Dataset(g) as b:
+  File "src/netCDF4/_netCDF4.pyx", line 2463, in netCDF4._netCDF4.Dataset.__init__
+OSError: [Errno -101] NetCDF: HDF error: '.../nudged/wrfout_d01_2026-07-30_19:00:00'
+Exit code: 1.
+
+Diagnostico (solo lectura, sin correcciones):
+- 5 wrfouts del brazo nudged NO son legibles con netCDF4/ncdump/h5py:
+    wrfout_d01_2026-07-30_19:00:00  32649797 bytes  mtime 2026-11-27 11:04:12
+    wrfout_d01_2026-07-30_20:00:00  32708033 bytes  mtime 2026-11-27 11:09
+    wrfout_d01_2026-07-30_21:00:00  32718270 bytes  mtime 2026-11-27 11:14
+    wrfout_d01_2026-07-30_22:00:00  32596224 bytes  mtime 2026-11-27 11:19
+    wrfout_d01_2026-07-30_23:00:00  32549609 bytes  mtime 2026-11-27 11:24
+  Todos tienen cabecera HDF5 valida (\x89HDF\r\n\x1a\n) pero el object header esta corrupto:
+    ncdump -k -> "NetCDF: HDF error"
+    h5dump -H -> "internal error (file h5dump.c:line 1543)"
+    h5py -> "Unable to get group info (bad object header version number)"
+- Los otros 32 wrfouts del mismo brazo nudged y los 37 del brazo control SON legibles.
+- Los 37 wrfouts de REF son legibles.
+- El log wrf_nudged.log registra exactamente dos errores de apertura:
+    línea 16240: "open_hist_w : error opening .../wrfout_d01_2026-07-30_19:00:00 for writing. -1021"
+    línea 24870: "open_hist_w : error opening .../wrfout_d01_2026-07-30_23:00:00 for writing. -1021"
+  Los tiempos de escritura de 19Z y 23Z son 0.02249 s y 0.02269 s (escritura abortada),
+  mientras que 20Z/21Z/22Z tardaron ~0.78-0.81 s y 00Z 0.845 s.
+- No hay otros errores de escritura en control ni en REF. No hay procesos lsof sobre los archivos.
+- Espacio en disco al diagnosticar: 43G libres de 491G (/dev/sda1).
+
+Causa NO determinada. No se aplico ninguna correccion, no se borraron archivos y
+no se reejecuto ningun brazo. Se solicita instruccion antes de continuar.

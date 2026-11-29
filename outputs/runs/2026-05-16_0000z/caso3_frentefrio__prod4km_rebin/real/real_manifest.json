@@ -1,0 +1,73 @@
+{
+  "caso": "caso3_frentefrio__prod4km_rebin",
+  "stage": "real",
+  "status": "OK",
+  "t0": "2026-05-16_00:00:00T00:00:00Z",
+  "start": "2026-05-15_12:00:00",
+  "end": "2026-05-17_00:00:00",
+  "run_hours": 36,
+  "command": "./real.exe > real.log 2>&1",
+  "return_code": 0,
+  "success_marker": "real_em: SUCCESS COMPLETE REAL_EM INIT",
+  "binario": "/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/real.exe",
+  "namelist_input": {
+    "file": "real/namelist.input",
+    "sha256": "555dc533f670596a0e94904227f09e732831c6ab8fde61f20317effaa9b3a7af",
+    "bytes": 4577
+  },
+  "wrfinput_d01": {
+    "file": "real/wrfinput_d01",
+    "sha256": "66a3ea3c2db764b0ee71fa449897a1cb58593962209bfd27f02ba60801fffc58",
+    "bytes": 29436042,
+    "attrs": {
+      "MAP_PROJ": 1,
+      "CEN_LAT": -31.12099838256836,
+      "CEN_LON": -69.4329833984375,
+      "TRUELAT1": -31.121000289916992,
+      "TRUELAT2": -31.121000289916992,
+      "STAND_LON": -69.43299865722656,
+      "DX": 4000.0,
+      "DY": 4000.0,
+      "BOTTOM-TOP_GRID_DIMENSION": 35,
+      "WEST-EAST_GRID_DIMENSION": 141,
+      "SOUTH-NORTH_GRID_DIMENSION": 200,
+      "START_DATE": "2026-05-15_12:00:00",
+      "Times_first": "2026-05-15_12:00:00",
+      "Times_last": "2026-05-15_12:00:00",
+      "Times_count": 1
+    }
+  },
+  "wrfbdy_d01": {
+    "file": "real/wrfbdy_d01",
+    "sha256": "01736377438a75d9a5a6e7d0c7991a77aa9958c5d81d06690b5d1e05977180ff",
+    "bytes": 43821353,
+    "attrs": {
+      "MAP_PROJ": 1,
+      "CEN_LAT": -31.12099838256836,
+      "CEN_LON": -69.4329833984375,
+      "TRUELAT1": -31.121000289916992,
+      "TRUELAT2": -31.121000289916992,
+      "STAND_LON": -69.43299865722656,
+      "DX": 4000.0,
+      "DY": 4000.0,
+      "BOTTOM-TOP_GRID_DIMENSION": 35,
+      "WEST-EAST_GRID_DIMENSION": 141,
+      "SOUTH-NORTH_GRID_DIMENSION": 200,
+      "START_DATE": "2026-05-15_12:00:00",
+      "Times_first": "2026-05-15_12:00:00",
+      "Times_last": "2026-05-16_21:00:00",
+      "Times_count": 12
+    }
+  },
+  "real_log": {
+    "file": "real/real.log",
+    "sha256": "7ec5610ddf601b871d792e25476e25f485f59b3041a789bbd2be267504dd8d65",
+    "bytes": 21263
+  },
+  "met_em_source_count": 13,
+  "cleanup_removed": [
+    "symlinks de ejecutables/tablas",
+    "symlinks met_em",
+    "namelist.output"
+  ]
+}

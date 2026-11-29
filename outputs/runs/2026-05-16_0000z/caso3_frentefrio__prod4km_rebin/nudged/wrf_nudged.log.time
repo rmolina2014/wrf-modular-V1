@@ -1,0 +1,14 @@
+{
+  "etiqueta": "nudged",
+  "comando": "./wrf.exe",
+  "cwd": "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/nudged",
+  "inicio": "2026-11-29 16:19:13",
+  "fin": "2026-11-29 19:40:22",
+  "elapsed_wall_s": 12068.91,
+  "user_s": 11746.86,
+  "system_s": 320.67,
+  "maximum_resident_set_size_kbytes": 1424956,
+  "exit_status": 0,
+  "terminado_por_senal": null,
+  "cortado_por": null
+}

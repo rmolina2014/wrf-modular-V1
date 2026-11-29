@@ -1,0 +1,38 @@
+Fecha: 2026-11-27
+Rama: prod4km
+Tarea: repeticion Caso 1 con binario PHASE4_ETAPA3 (sufijo _rebin)
+
+PASO DONDE SE DETIENE: Paso 1 (directorio nuevo y namelists), comparacion
+`diff $REF/$d/namelist.input $X/$d/namelist.input`.
+
+No se corrio WPS, real.exe ni WRF. No se modifico ningun script del repositorio.
+No se tocaron los resultados de REF.
+
+Paso 0 verificado antes del arranque:
+  wrf.exe  sha256 91283460023d25d751ad7c6fc479624e126be0cc3308b23a284b2298084643b3  OK
+  real.exe sha256 c7176b8843c052438a8fe1a0db64b5bfb43099320c716576bf4ed6f303511f7b  OK
+  Copias en outputs/binarios_prod4km/ y SHA256SUMS.txt / build_info.txt generados.
+
+Mensaje exacto de la comparacion (guardado tambien en
+$X/informes/diff_namelists_vs_REF.txt):
+
+=== diff control: REF vs outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin ===
+29c29
+<  history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km/control/wrfout_d<domain>_<date>"
+---
+>  history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d<domain>_<date>"
+=== diff nudged: REF vs outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin ===
+31c31
+<  history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km/nudged/wrfout_d<domain>_<date>"
+---
+>  history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d<domain>_<date>"
+
+CAUSA: `scripts/prod4km/render_namelists.py` escribe `history_outname` con la
+ruta absoluta del `--case-dir`. Al usar el directorio obligatorio con sufijo
+`_rebin`, esa unica linea difiere de REF. Es la ruta de salida necesaria para
+no sobrescribir los wrfout originales; no hay diferencias de fisica, dinamica,
+dominio, fechas ni bloque &fdda.
+
+La instruccion del Paso 1 exige diff vacio y la regla 5 exige detenerse y avisar
+ante cualquier diferencia. No se aplico ninguna correccion. Se solicita
+instruccion antes de continuar.

@@ -1,0 +1,9 @@
+real.exe nuevo: /home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/real.exe
+wrfinput_d01:
+  cmp=DIFIERE (anotado, no bloqueante)
+60714bf92fd7d579b2c886c6bab2ed712208b3fc4444bbb39c9c748bc65af37b  /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km/real/wrfinput_d01
+66a3ea3c2db764b0ee71fa449897a1cb58593962209bfd27f02ba60801fffc58  /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/real/wrfinput_d01
+wrfbdy_d01:
+  cmp=IGUAL
+01736377438a75d9a5a6e7d0c7991a77aa9958c5d81d06690b5d1e05977180ff  /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km/real/wrfbdy_d01
+01736377438a75d9a5a6e7d0c7991a77aa9958c5d81d06690b5d1e05977180ff  /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/real/wrfbdy_d01

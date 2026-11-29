@@ -1,0 +1,4 @@
+29c29
+<  history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km/control/wrfout_d<domain>_<date>"
+---
+>  history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/control/wrfout_d<domain>_<date>"

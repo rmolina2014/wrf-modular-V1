@@ -1,0 +1,17 @@
+Fecha: 2026-11-29 13:00 -0300
+Rama: prod4km
+Tarea: repeticion Caso 3 con binario PHASE4_ETAPA3 (sufijo _rebin)
+
+Primer arranque del adaptador /tmp/opencode/rebin_case3_full.sh:
+  ERROR: no existe X (debe crearse antes con los namelists)
+  exit code 1.
+
+Causa: el adaptador copiado de rebin_case.sh verificaba que X existiera ANTES del
+Paso 1, pero en el Caso 3 el Paso 1 es el que crea X con render_namelists.py.
+
+Estado: aborto inmediato; no se creo X, no se copiaron met_em ni OBS, no se
+ejecuto real.exe ni WRF, no se toco REF ni main.
+
+Correccion aplicada SOLO en la copia /tmp/opencode/rebin_case3_full.sh:
+  mkdir -p "$X" antes de la verificacion de existencia.
+No se modifico ningun script del repositorio. Se reanuda desde el Paso 1.

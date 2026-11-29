@@ -1,0 +1,4 @@
+=== INICIO 2026-11-27T07:25:38-03:00 caso1_zonda__prod4km__rebin ===
+REF=/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km
+X=/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km__rebin
+ERROR: no existe X (debe crearse antes con los namelists)

@@ -1,0 +1,228 @@
+=== INICIO 2026-11-29T13:00:32-03:00 caso3_frentefrio__prod4km_rebin ===
+REF=/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km
+X=/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin
+ERROR: no existe X (debe crearse antes con los namelists)
+=== INICIO 2026-11-29T13:01:01-03:00 caso3_frentefrio__prod4km_rebin ===
+REF=/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km
+X=/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin
+OK: /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/wps/namelist.wps
+OK: /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/namelist_control.input
+OK: /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/namelist_nudged.input
+control: lineas distintas=1
+  linea 29: REF=history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km/control/wrfout_d<domain>_<date>"
+  linea 29: X  =history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/control/wrfout_d<domain>_<date>"
+nudged: lineas distintas=1
+  linea 31: REF=history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km/nudged/wrfout_d<domain>_<date>"
+  linea 31: X  =history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/nudged/wrfout_d<domain>_<date>"
+namelist.wps identico = True
+PASO 1 OK: namelists renderizados; unica diferencia history_outname (autorizada)
+PASO 2 OK: OBS y met_em copiados; OBS_IGUAL=3166ac181e09bcfe751f04c2fc748d3b030f7ca99d961a5684238c1774740c26
+control: ignoradas las lineas history_outname (ruta obligatoria _rebin)
+control: resto del namelist identico = True
+nudged: ignoradas las lineas history_outname (ruta obligatoria _rebin)
+nudged: resto del namelist identico = True
+namelist.wps identico = True
+{"etiqueta": "real", "comando": "./real.exe", "cwd": "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/real", "inicio": "2026-11-29 13:01:01", "fin": "2026-11-29 13:01:07", "elapsed_wall_s": 6.01, "user_s": 5.28, "system_s": 0.31, "maximum_resident_set_size_kbytes": 902296, "exit_status": 0, "terminado_por_senal": null, "cortado_por": null}
+OK /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/real/real_manifest.json status=OK wrfinput=29436042 wrfbdy=43821353
+real.exe nuevo: /home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/real.exe
+wrfinput_d01:
+  cmp=DIFIERE (anotado, no bloqueante)
+60714bf92fd7d579b2c886c6bab2ed712208b3fc4444bbb39c9c748bc65af37b  /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km/real/wrfinput_d01
+66a3ea3c2db764b0ee71fa449897a1cb58593962209bfd27f02ba60801fffc58  /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/real/wrfinput_d01
+wrfbdy_d01:
+  cmp=IGUAL
+01736377438a75d9a5a6e7d0c7991a77aa9958c5d81d06690b5d1e05977180ff  /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km/real/wrfbdy_d01
+01736377438a75d9a5a6e7d0c7991a77aa9958c5d81d06690b5d1e05977180ff  /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/real/wrfbdy_d01
+PASO 4 OK: real.exe nuevo, wrfinput/wrfbdy copiados a ambos brazos
+=== LANZANDO control 2026-11-29T13:01:08-03:00 ===
+2026-11-29T13:01:08 control: preparado (binario=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/wrf.exe, tablas=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/test/em_real)
+2026-11-29T13:01:08 control: lanzado con ./wrf.exe (1 tarea, OMP=1)
+2026-11-29T16:19:13 control: time file: {'etiqueta': 'control', 'comando': './wrf.exe', 'cwd': '/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/control', 'inicio': '2026-11-29 13:01:08', 'fin': '2026-11-29 16:18:48', 'elapsed_wall_s': 11859.36, 'user_s': 11532.38, 'system_s': 325.48, 'maximum_resident_set_size_kbytes': 1381964, 'exit_status': 0, 'terminado_por_senal': None, 'cortado_por': None}
+2026-11-29T16:19:13 control: OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/control_manifest_detalle_rebin.json
+2026-11-29T16:19:13 control: limpieza de symlinks/tablas generadas OK
+=== LANZANDO nudged 2026-11-29T16:19:13-03:00 ===
+2026-11-29T16:19:13 nudged: preparado (binario=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/wrf.exe, tablas=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/test/em_real)
+2026-11-29T16:19:13 nudged: lanzado con ./wrf.exe (1 tarea, OMP=1)
+2026-11-29T19:40:46 nudged: time file: {'etiqueta': 'nudged', 'comando': './wrf.exe', 'cwd': '/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/nudged', 'inicio': '2026-11-29 16:19:13', 'fin': '2026-11-29 19:40:22', 'elapsed_wall_s': 12068.91, 'user_s': 11746.86, 'system_s': 320.67, 'maximum_resident_set_size_kbytes': 1424956, 'exit_status': 0, 'terminado_por_senal': None, 'cortado_por': None}
+2026-11-29T19:40:47 nudged: OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/nudged_manifest_detalle_rebin.json
+2026-11-29T19:40:47 nudged: limpieza de symlinks/tablas generadas OK
+PASO 5 OK: control y nudged completos
+{
+  "caso": "caso3_frentefrio__prod4km_rebin",
+  "fin": "2026-11-29T19:41:22",
+  "validacion": {
+    "returncode": 0,
+    "stdout": "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/informes/validacion_stdout.log"
+  },
+  "protocolo_temporal": {
+    "returncode": 0,
+    "stdout": "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/informes/protocolo_temporal_adaptado.txt",
+    "verificador": "/tmp/opencode/verifica_protocolo_temporal_adaptado.py",
+    "script_original": {
+      "returncode": 1,
+      "stdout": "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/informes/protocolo_temporal.txt"
+    }
+  },
+  "nudging_xtime": {
+    "xtime_min": 0.0,
+    "xtime_max": 720.0,
+    "lineas_obs_nudging_o_in4dob": 5788,
+    "ultima_linea": "****** CALL IN4DOB AT KTAU =  2880 AND XTIME =     720.00:  NSTA =      12 ******",
+    "ultimo_xtime_call_in4dob": 720.0,
+    "sin_lecturas_obs_despues": true,
+    "fdda_end_esperado": 720.0,
+    "ok": true
+  },
+  "resultado": "completado"
+}
+PASO 6 OK: validacion y protocolo temporal
+[
+  {
+    "estacion": "INTA_POCITO",
+    "rol": "asimilacion",
+    "lat_real": -31.65,
+    "lon_real": -68.5833,
+    "elev_real_m": 615,
+    "i_vecino": 90,
+    "j_vecino": 84,
+    "lat_modelo": -31.65778,
+    "lon_modelo": -68.56653,
+    "dist_vecino_m": 1807.7,
+    "hgt_modelo_vecino_m": 596.4,
+    "delta_vecino_m": -18.6,
+    "hgt_modelo_interp_m": 644.8,
+    "delta_interp_m": 29.8,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "ULLUM_EMBALSE",
+    "rol": "evaluacion",
+    "lat_real": -31.4667,
+    "lon_real": -68.6667,
+    "elev_real_m": 768,
+    "i_vecino": 88,
+    "j_vecino": 89,
+    "lat_modelo": -31.47842,
+    "lon_modelo": -68.65256,
+    "dist_vecino_m": 1870.4,
+    "hgt_modelo_vecino_m": 788.7,
+    "delta_vecino_m": 20.7,
+    "hgt_modelo_interp_m": 790.1,
+    "delta_interp_m": 22.1,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "ECOHUMUS",
+    "rol": "asimilacion",
+    "lat_real": -31.65,
+    "lon_real": -68.3,
+    "elev_real_m": 600,
+    "i_vecino": 96,
+    "j_vecino": 84,
+    "lat_modelo": -31.65585,
+    "lon_modelo": -68.31296,
+    "dist_vecino_m": 1388.3,
+    "hgt_modelo_vecino_m": 576.6,
+    "delta_vecino_m": -23.4,
+    "hgt_modelo_interp_m": 577.0,
+    "delta_interp_m": -23.0,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "PUNTA_NEGRA",
+    "rol": "asimilacion",
+    "lat_real": -31.5192,
+    "lon_real": -68.8178,
+    "elev_real_m": 800,
+    "i_vecino": 84,
+    "j_vecino": 88,
+    "lat_modelo": -31.51531,
+    "lon_modelo": -68.82104,
+    "dist_vecino_m": 530.6,
+    "hgt_modelo_vecino_m": 1038.9,
+    "delta_vecino_m": 238.9,
+    "hgt_modelo_interp_m": 1043.5,
+    "delta_interp_m": 243.5,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "INTA_SANMARTIN",
+    "rol": "evaluacion",
+    "lat_real": -31.5,
+    "lon_real": -68.25,
+    "elev_real_m": 600,
+    "i_vecino": 98,
+    "j_vecino": 88,
+    "lat_modelo": -31.5112,
+    "lon_modelo": -68.23026,
+    "dist_vecino_m": 2248.1,
+    "hgt_modelo_vecino_m": 889.2,
+    "delta_vecino_m": 289.2,
+    "hgt_modelo_interp_m": 720.7,
+    "delta_interp_m": 120.7,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "VALLE_FERTIL",
+    "rol": "asimilacion",
+    "lat_real": -30.6335,
+    "lon_real": -67.4682,
+    "elev_real_m": 900,
+    "i_vecino": 116,
+    "j_vecino": 112,
+    "lat_modelo": -30.63861,
+    "lon_modelo": -67.48853,
+    "dist_vecino_m": 2026.0,
+    "hgt_modelo_vecino_m": 981.3,
+    "delta_vecino_m": 81.3,
+    "hgt_modelo_interp_m": 926.7,
+    "delta_interp_m": 26.7,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "CUESTA_Viento",
+    "rol": "asimilacion",
+    "lat_real": -30.1833,
+    "lon_real": -69.0667,
+    "elev_real_m": 1530,
+    "i_vecino": 78,
+    "j_vecino": 125,
+    "lat_modelo": -30.18511,
+    "lon_modelo": -69.07925,
+    "dist_vecino_m": 1223.4,
+    "hgt_modelo_vecino_m": 1557.6,
+    "delta_vecino_m": 27.6,
+    "hgt_modelo_interp_m": 1576.4,
+    "delta_interp_m": 46.4,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  },
+  {
+    "estacion": "CARACOLES",
+    "rol": "evaluacion",
+    "lat_real": -31.5194,
+    "lon_real": -68.9851,
+    "elev_real_m": 942,
+    "i_vecino": 80,
+    "j_vecino": 88,
+    "lat_modelo": -31.516,
+    "lon_modelo": -68.98987,
+    "dist_vecino_m": 589.6,
+    "hgt_modelo_vecino_m": 1314.6,
+    "delta_vecino_m": 372.6,
+    "hgt_modelo_interp_m": 1328.2,
+    "delta_interp_m": 386.2,
+    "brazos": "control y nudged (misma geo_em.d01)"
+  }
+]
+OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/informes/PASO5_alturas_estaciones.csv
+PASO 7 OK: alturas de estaciones
+OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/informes/comparacion_vs_REF.txt
+OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/informes/comparacion_vs_REF_resumen.csv
+OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/informes/comparacion_metricas_estaciones.csv
+PASO 8 OK: comparacion vs REF
+OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/control_manifest.json
+OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/nudged_manifest.json
+PASO 9 OK: manifests
+OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/informes/REPETICION_BINARIO.md
+INFORME OK: /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/informes/REPETICION_BINARIO.md
+CASO caso3_frentefrio__prod4km_rebin: TODOS LOS PASOS OK 2026-11-29T19:41:33-03:00

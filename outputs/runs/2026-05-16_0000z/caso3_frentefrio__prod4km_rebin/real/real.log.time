@@ -1,0 +1,14 @@
+{
+  "etiqueta": "real",
+  "comando": "./real.exe",
+  "cwd": "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/real",
+  "inicio": "2026-11-29 13:01:01",
+  "fin": "2026-11-29 13:01:07",
+  "elapsed_wall_s": 6.01,
+  "user_s": 5.28,
+  "system_s": 0.31,
+  "maximum_resident_set_size_kbytes": 902296,
+  "exit_status": 0,
+  "terminado_por_senal": null,
+  "cortado_por": null
+}

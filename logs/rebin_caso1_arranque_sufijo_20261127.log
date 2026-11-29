@@ -1,0 +1,26 @@
+Fecha: 2026-11-27 07:25:38 -0300
+Rama: prod4km
+Tarea: repeticion Caso 1 con binario PHASE4_ETAPA3 (sufijo _rebin)
+
+Fallo detectado en el controlador adaptado /tmp/opencode/rebin_case.sh:
+  construia CASO_REBIN="${CASO_REF}__rebin" y por eso buscaba
+  outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km__rebin
+  en lugar de outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin.
+
+ mensaje: "ERROR: no existe X (debe crearse antes con los namelists)"
+ exit code: 1
+
+Estado: aborto INMEDIATO antes de copiar inputs, ejecutar real.exe o WRF.
+No se modificaron namelists, OBS_DOMAIN101, met_em ni resultados de REF.
+No se tocaron scripts del repositorio. No se hicieron commits.
+
+Correccion aplicada SOLO en el adaptador /tmp/opencode/rebin_case.sh:
+  CASO_REBIN="${CASO_REF}_rebin" (un solo guion bajo antes de rebin).
+Se reanuda el Paso 2 desde el principio; el directorio _rebin solo contenia
+los namelists generados en el Paso 1.
+
+Segundo arranque (07:25:56 -0300): el mismo sufijo erroneo quedaba ademas en
+la construccion de X (`${CASO_REF}__rebin`), por lo que volvio a abortar con
+el mismo mensaje antes de cualquier ejecucion. Corregido tambien ese punto;
+verificado con `grep rebin /tmp/opencode/rebin_case.sh` que todas las rutas
+usan un solo `_rebin`. Ninguno de los dos arranques escribio en REF.

@@ -1,0 +1,5 @@
+2026-11-29T16:19:13 nudged: preparado (binario=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/wrf.exe, tablas=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/test/em_real)
+2026-11-29T16:19:13 nudged: lanzado con ./wrf.exe (1 tarea, OMP=1)
+2026-11-29T19:40:46 nudged: time file: {'etiqueta': 'nudged', 'comando': './wrf.exe', 'cwd': '/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/nudged', 'inicio': '2026-11-29 16:19:13', 'fin': '2026-11-29 19:40:22', 'elapsed_wall_s': 12068.91, 'user_s': 11746.86, 'system_s': 320.67, 'maximum_resident_set_size_kbytes': 1424956, 'exit_status': 0, 'terminado_por_senal': None, 'cortado_por': None}
+2026-11-29T19:40:47 nudged: OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/nudged_manifest_detalle_rebin.json
+2026-11-29T19:40:47 nudged: limpieza de symlinks/tablas generadas OK

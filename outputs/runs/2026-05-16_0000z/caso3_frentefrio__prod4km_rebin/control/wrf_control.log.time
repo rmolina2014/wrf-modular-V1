@@ -1,0 +1,14 @@
+{
+  "etiqueta": "control",
+  "comando": "./wrf.exe",
+  "cwd": "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/control",
+  "inicio": "2026-11-29 13:01:08",
+  "fin": "2026-11-29 16:18:48",
+  "elapsed_wall_s": 11859.36,
+  "user_s": 11532.38,
+  "system_s": 325.48,
+  "maximum_resident_set_size_kbytes": 1381964,
+  "exit_status": 0,
+  "terminado_por_senal": null,
+  "cortado_por": null
+}

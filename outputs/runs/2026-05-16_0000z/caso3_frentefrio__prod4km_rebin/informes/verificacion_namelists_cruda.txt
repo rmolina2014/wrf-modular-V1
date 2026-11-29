@@ -1,0 +1,7 @@
+control: lineas distintas=1
+  linea 29: REF=history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km/control/wrfout_d<domain>_<date>"
+  linea 29: X  =history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/control/wrfout_d<domain>_<date>"
+nudged: lineas distintas=1
+  linea 31: REF=history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km/nudged/wrfout_d<domain>_<date>"
+  linea 31: X  =history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km_rebin/nudged/wrfout_d<domain>_<date>"
+namelist.wps identico = True
