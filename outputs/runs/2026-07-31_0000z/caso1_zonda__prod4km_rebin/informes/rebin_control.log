@@ -1,0 +1,5 @@
+2026-11-27T07:26:30 control: preparado (binario=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/wrf.exe, tablas=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/test/em_real)
+2026-11-27T07:26:30 control: lanzado con ./wrf.exe (1 tarea, OMP=1)
+2026-11-27T10:26:04 control: time file: {'etiqueta': 'control', 'comando': './wrf.exe', 'cwd': '/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control', 'inicio': '2026-11-27 07:26:30', 'fin': '2026-11-27 10:25:44', 'elapsed_wall_s': 10753.13, 'user_s': 10428.26, 'system_s': 323.3, 'maximum_resident_set_size_kbytes': 1381096, 'exit_status': 0, 'terminado_por_senal': None, 'cortado_por': None}
+2026-11-27T10:26:05 control: OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control_manifest_detalle_rebin.json
+2026-11-27T10:26:05 control: limpieza de symlinks/tablas generadas OK

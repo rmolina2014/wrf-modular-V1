@@ -1,0 +1,10 @@
+=== diff control: REF vs outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin ===
+29c29
+<  history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km/control/wrfout_d<domain>_<date>"
+---
+>  history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d<domain>_<date>"
+=== diff nudged: REF vs outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin ===
+31c31
+<  history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km/nudged/wrfout_d<domain>_<date>"
+---
+>  history_outname                     = "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d<domain>_<date>"

@@ -1,0 +1,14 @@
+{
+  "etiqueta": "control",
+  "comando": "./wrf.exe",
+  "cwd": "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control",
+  "inicio": "2026-11-27 07:26:30",
+  "fin": "2026-11-27 10:25:44",
+  "elapsed_wall_s": 10753.13,
+  "user_s": 10428.26,
+  "system_s": 323.3,
+  "maximum_resident_set_size_kbytes": 1381096,
+  "exit_status": 0,
+  "terminado_por_senal": null,
+  "cortado_por": null
+}

@@ -1,0 +1,5 @@
+nudged wrfout_d01_2026-07-30_19:00:00 ILEGIBLE (OSError: [Errno -101] NetCDF: HDF error: b'/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-30_19:00:00')
+nudged wrfout_d01_2026-07-30_20:00:00 ILEGIBLE (OSError: [Errno -101] NetCDF: HDF error: b'/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-30_20:00:00')
+nudged wrfout_d01_2026-07-30_21:00:00 ILEGIBLE (OSError: [Errno -101] NetCDF: HDF error: b'/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-30_21:00:00')
+nudged wrfout_d01_2026-07-30_22:00:00 ILEGIBLE (OSError: [Errno -101] NetCDF: HDF error: b'/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-30_22:00:00')
+nudged wrfout_d01_2026-07-30_23:00:00 ILEGIBLE (OSError: [Errno -101] NetCDF: HDF error: b'/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-30_23:00:00')

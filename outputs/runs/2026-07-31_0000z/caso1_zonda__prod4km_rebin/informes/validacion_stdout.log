@@ -1,0 +1,1061 @@
+Protocolo temporal: t0=2026-07-31 00:00:00, horizonte=24 h
+Validando: wrfout_d01_2026-07-31_01:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/01Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_01:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_01:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/01Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/01Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/01Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/01Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_01:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      +1.79       3.33       3.56   -0.097      +2.02       3.53       3.76   -0.210
+T2 (K)             7         [2.65, 4.21]         [2.85, 4.43]
+PSFC (hPa)         8     -11.91      12.76      16.33    0.943     -11.93      12.74      16.35    0.943
+PSFC (hPa)         8        [8.22, 23.56]        [8.16, 23.62]
+RH (%)             7     -23.81      24.46      31.95    0.581     -27.70      28.29      34.60    0.578
+RH (%)             7       [14.12, 44.68]       [19.41, 46.35]
+Wind (m/s)         7      +4.92       4.92       6.26   -0.343      +4.70       4.88       6.13   -0.437
+Wind (m/s)         7         [2.70, 8.46]         [2.65, 8.28]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_02:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/02Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_02:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_02:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/02Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/02Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/02Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/02Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_02:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      +2.24       3.73       4.04   -0.252      +2.39       3.86       4.17   -0.318
+T2 (K)             7         [2.93, 4.97]         [3.08, 5.07]
+PSFC (hPa)         8     -12.32      12.96      16.67    0.942     -12.23      12.89      16.55    0.943
+PSFC (hPa)         8        [8.42, 24.10]        [8.41, 23.93]
+RH (%)             7     -28.11      28.84      35.96    0.555     -31.30      32.00      38.29    0.536
+RH (%)             7       [20.28, 48.38]       [23.85, 49.76]
+Wind (m/s)         7      +4.77       4.79       6.41   -0.258      +4.69       4.88       6.37   -0.313
+Wind (m/s)         7         [2.52, 9.34]         [2.66, 9.18]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_03:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/03Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_03:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_03:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/03Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/03Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/03Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/03Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_03:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      +2.99       4.50       4.77   -0.446      +3.12       4.59       4.88   -0.480
+T2 (K)             7         [3.62, 5.73]         [3.66, 5.83]
+PSFC (hPa)         8     -12.31      13.05      16.78    0.941     -12.34      13.04      16.77    0.941
+PSFC (hPa)         8        [8.95, 24.30]        [8.94, 24.26]
+RH (%)             7     -33.18      34.18      42.68    0.425     -35.59      36.60      44.34    0.405
+RH (%)             7       [23.86, 54.21]       [26.26, 55.38]
+Wind (m/s)         7      +4.58       4.90       6.67   -0.250      +4.43       4.81       6.52   -0.265
+Wind (m/s)         7         [2.14, 9.92]         [2.23, 9.59]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_04:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/04Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_04:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_04:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/04Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/04Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/04Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/04Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_04:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      +3.38       4.84       5.26   -0.368      +3.56       5.03       5.44   -0.439
+T2 (K)             7         [3.73, 6.54]         [3.92, 6.70]
+PSFC (hPa)         8     -12.41      13.14      16.85    0.941     -12.44      13.17      16.85    0.941
+PSFC (hPa)         8        [9.20, 23.99]        [9.24, 23.94]
+RH (%)             7     -34.23      35.53      44.06    0.401     -37.18      38.53      46.69    0.359
+RH (%)             7       [25.83, 57.19]       [28.85, 59.84]
+Wind (m/s)         7      +5.18       5.27       7.17   -0.130      +4.93       5.12       6.80   -0.176
+Wind (m/s)         7        [2.77, 10.73]         [2.84, 9.95]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_05:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/05Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_05:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_05:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/05Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/05Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/05Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/05Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_05:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      +3.81       4.62       5.20   -0.191      +3.96       4.77       5.33   -0.228
+T2 (K)             7         [3.29, 6.52]         [3.41, 6.62]
+PSFC (hPa)         8     -11.98      13.10      16.64    0.940     -11.99      13.04      16.65    0.939
+PSFC (hPa)         8        [8.47, 23.99]        [8.45, 24.07]
+RH (%)             7     -32.90      33.12      41.65    0.447     -33.73      34.19      41.96    0.444
+RH (%)             7       [23.78, 54.91]       [24.06, 54.83]
+Wind (m/s)         7      +5.73       5.73       7.71   -0.129      +6.05       6.05       7.90   -0.161
+Wind (m/s)         7        [2.69, 11.38]        [3.12, 11.52]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_06:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/06Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_06:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_06:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/06Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/06Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/06Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/06Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_06:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      +4.07       4.88       5.51   -0.192      +4.16       4.98       5.59   -0.197
+T2 (K)             7         [3.48, 6.96]         [3.57, 7.02]
+PSFC (hPa)         8     -11.69      12.83      16.41    0.939     -11.73      12.87      16.49    0.938
+PSFC (hPa)         8        [7.97, 23.70]        [8.01, 23.84]
+RH (%)             7     -35.96      35.96      44.62    0.396     -37.28      37.28      45.52    0.381
+RH (%)             7       [26.88, 58.13]       [28.79, 58.67]
+Wind (m/s)         7      +5.74       5.74       7.90   -0.363      +5.73       5.73       7.92   -0.332
+Wind (m/s)         7        [2.85, 12.30]        [2.68, 12.31]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_07:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/07Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_07:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_07:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/07Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/07Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/07Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/07Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_07:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      +5.40       6.26       6.96   -0.221      +5.50       6.42       7.12   -0.302
+T2 (K)             7         [4.72, 8.28]         [4.84, 8.53]
+PSFC (hPa)         8     -11.75      12.82      16.38    0.941     -11.86      13.02      16.60    0.938
+PSFC (hPa)         8        [8.23, 23.49]        [8.22, 23.75]
+RH (%)             7     -43.41      44.02      52.84    0.196     -45.40      46.05      54.52    0.152
+RH (%)             7       [30.27, 66.54]       [32.52, 67.64]
+Wind (m/s)         7      +7.83       7.83      10.48   -0.215      +8.00       8.00      10.51   -0.258
+Wind (m/s)         7        [4.15, 15.04]        [4.28, 15.07]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_08:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/08Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_08:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_08:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/08Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/08Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/08Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/08Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_08:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      +5.79       6.17       6.96   -0.028      +5.69       6.04       6.83   -0.019
+T2 (K)             7         [4.72, 8.60]         [4.69, 8.39]
+PSFC (hPa)         8     -11.51      12.53      16.17    0.941     -11.54      12.60      16.19    0.941
+PSFC (hPa)         8        [8.11, 23.29]        [8.18, 23.27]
+RH (%)             7     -47.93      48.39      55.47    0.141     -48.89      49.28      56.39    0.119
+RH (%)             7       [35.31, 68.14]       [35.97, 68.49]
+Wind (m/s)         7      +8.59       8.59      11.14   -0.003      +8.31       8.31      11.10   -0.012
+Wind (m/s)         7        [4.20, 15.33]        [3.71, 15.40]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_09:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/09Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_09:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_09:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/09Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/09Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/09Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/09Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_09:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      +5.00       5.73       6.36   -0.276      +5.00       5.71       6.35   -0.250
+T2 (K)             7         [4.01, 8.09]         [4.11, 8.13]
+PSFC (hPa)         8     -11.58      12.60      16.28    0.939     -11.52      12.57      16.25    0.939
+PSFC (hPa)         8        [8.97, 23.68]        [8.93, 23.68]
+RH (%)             7     -51.79      52.55      57.68    0.078     -51.53      52.27      57.49    0.093
+RH (%)             7       [42.13, 69.36]       [42.30, 69.40]
+Wind (m/s)         7      +9.07       9.07      10.98    0.131      +9.00       9.00      10.93    0.060
+Wind (m/s)         7        [5.27, 15.54]        [5.25, 15.45]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_10:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/10Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_10:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_10:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/10Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/10Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/10Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/10Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_10:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      +4.33       7.53       8.00   -0.286      +4.32       7.54       7.99   -0.293
+T2 (K)             7        [5.80, 10.01]         [5.83, 9.97]
+PSFC (hPa)         8     -11.67      12.68      16.40    0.938     -11.68      12.64      16.42    0.938
+PSFC (hPa)         8        [8.94, 23.81]        [8.91, 23.93]
+RH (%)             7     -47.55      48.60      56.77    0.051     -47.39      48.45      56.62    0.057
+RH (%)             7       [39.19, 70.79]       [38.81, 70.57]
+Wind (m/s)         7     +11.38      11.38      12.28    0.532     +11.25      11.25      12.18    0.550
+Wind (m/s)         7        [8.60, 14.89]        [8.51, 14.98]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_11:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/11Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_11:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_11:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/11Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/11Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/11Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/11Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_11:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      +2.87       7.87       8.19   -0.360      +2.88       7.84       8.16   -0.347
+T2 (K)             7         [6.51, 9.91]         [6.49, 9.87]
+PSFC (hPa)         8     -11.75      13.15      16.98    0.930     -11.78      13.09      16.93    0.932
+PSFC (hPa)         8        [7.79, 24.09]        [7.76, 24.02]
+RH (%)             7     -41.96      43.98      54.83   -0.102     -42.11      44.09      54.98   -0.113
+RH (%)             7       [36.87, 70.27]       [36.97, 70.44]
+Wind (m/s)         7     +13.17      13.17      14.17    0.247     +13.24      13.24      14.24    0.259
+Wind (m/s)         7       [10.34, 16.87]       [10.39, 16.94]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_12:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/12Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_12:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_12:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/12Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/12Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/12Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/12Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_12:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      +1.92       7.24       8.13   -0.498      +1.86       7.18       8.04   -0.472
+T2 (K)             7        [5.59, 10.04]         [5.59, 9.97]
+PSFC (hPa)         8     -11.07      12.85      16.67    0.929     -11.02      12.84      16.67    0.929
+PSFC (hPa)         8        [7.23, 24.62]        [7.19, 24.62]
+RH (%)             7     -37.28      38.32      51.33   -0.268     -37.19      38.21      51.19   -0.249
+RH (%)             7       [27.55, 70.34]       [27.56, 70.14]
+Wind (m/s)         7     +13.12      13.12      14.12    0.314     +13.02      13.02      14.07    0.325
+Wind (m/s)         7        [9.90, 17.59]        [9.75, 17.59]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_13:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/13Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_13:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_13:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/13Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/13Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/13Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/13Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_13:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      +0.30       5.41       6.27   -0.418      +0.30       5.41       6.26   -0.416
+T2 (K)             7         [3.52, 8.83]         [3.53, 8.81]
+PSFC (hPa)         8     -10.52      12.51      16.11    0.931     -10.46      12.40      15.98    0.933
+PSFC (hPa)         8        [7.57, 23.48]        [7.44, 23.30]
+RH (%)             7     -31.85      31.85      44.87   -0.533     -31.87      31.87      44.90   -0.538
+RH (%)             7       [21.69, 61.83]       [21.73, 61.86]
+Wind (m/s)         7     +12.91      12.91      14.12   -0.143     +12.83      12.83      14.04   -0.125
+Wind (m/s)         7        [9.30, 18.37]        [9.23, 18.31]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_14:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/14Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_14:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_14:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/14Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/14Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/14Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/14Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_14:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      -1.00       3.69       4.25    0.124      -1.00       3.69       4.25    0.123
+T2 (K)             7         [2.73, 5.56]         [2.72, 5.56]
+PSFC (hPa)         8      -9.95      12.23      15.92    0.929      -9.98      12.23      15.94    0.929
+PSFC (hPa)         8        [7.91, 23.58]        [7.93, 23.62]
+RH (%)             7     -22.68      22.90      31.50   -0.333     -22.68      22.91      31.51   -0.338
+RH (%)             7        [7.28, 43.28]        [7.27, 43.30]
+Wind (m/s)         7     +12.61      12.61      14.19   -0.250     +12.66      12.66      14.24   -0.248
+Wind (m/s)         7        [9.36, 18.82]        [9.42, 18.85]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_15:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/15Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_15:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_15:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/15Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/15Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/15Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/15Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_15:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      -2.82       2.87       3.47    0.801      -2.82       2.87       3.47    0.800
+T2 (K)             7         [1.96, 4.78]         [1.95, 4.78]
+PSFC (hPa)         8      -9.64      11.93      15.32    0.934      -9.61      11.92      15.34    0.933
+PSFC (hPa)         8        [8.01, 23.12]        [7.96, 23.20]
+RH (%)             7     -11.15      11.67      15.42   -0.068     -11.17      11.73      15.48   -0.084
+RH (%)             7        [6.84, 22.28]        [6.86, 22.41]
+Wind (m/s)         7     +11.66      12.09      13.92   -0.323     +11.72      12.17      13.98   -0.324
+Wind (m/s)         7        [8.57, 18.18]        [8.68, 18.26]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_16:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/16Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_16:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_16:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/16Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/16Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/16Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/16Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_16:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      -3.91       3.91       4.26    0.903      -3.91       3.91       4.25    0.904
+T2 (K)             7         [3.10, 5.19]         [3.11, 5.17]
+PSFC (hPa)         8     -10.13      11.83      15.22    0.940     -10.12      11.82      15.20    0.940
+PSFC (hPa)         8        [7.11, 22.75]        [7.14, 22.68]
+RH (%)             7      -2.75       3.43       4.66    0.584      -2.81       3.44       4.68    0.589
+RH (%)             7         [1.77, 6.40]         [1.78, 6.40]
+Wind (m/s)         7     +10.30      10.30      11.54    0.251     +10.27      10.27      11.52    0.237
+Wind (m/s)         7        [7.92, 14.49]        [7.91, 14.51]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_17:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/17Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_17:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_17:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/17Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/17Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/17Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/17Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_17:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      -3.43       3.43       3.78    0.894      -3.42       3.42       3.78    0.894
+T2 (K)             7         [2.60, 4.65]         [2.59, 4.65]
+PSFC (hPa)         8     -10.91      12.15      15.92    0.936     -10.89      12.16      15.92    0.936
+PSFC (hPa)         8        [7.24, 23.42]        [7.26, 23.44]
+RH (%)             7      -2.66       2.92       3.55    0.801      -2.67       2.92       3.56    0.799
+RH (%)             7         [1.99, 4.81]         [1.96, 4.85]
+Wind (m/s)         7     +10.88      10.88      11.69   -0.011     +10.87      10.87      11.65    0.008
+Wind (m/s)         7        [7.89, 14.60]        [7.95, 14.51]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_18:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/18Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_18:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_18:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/18Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/18Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/18Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/18Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_18:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      -1.92       2.20       2.50    0.888      -1.92       2.20       2.49    0.889
+T2 (K)             7         [1.51, 3.50]         [1.51, 3.50]
+PSFC (hPa)         8     -11.51      12.53      16.31    0.937     -11.51      12.55      16.32    0.937
+PSFC (hPa)         8        [7.63, 24.25]        [7.65, 24.27]
+RH (%)             7      -4.85       4.85       5.96    0.555      -4.86       4.86       5.96    0.555
+RH (%)             7         [2.88, 8.60]         [2.88, 8.59]
+Wind (m/s)         7      +8.09       8.09       9.18   -0.022      +8.05       8.05       9.11   -0.019
+Wind (m/s)         7        [5.63, 11.83]        [5.62, 11.69]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_19:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/19Z
+Estaciones: 8
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_19:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_19:00:00
+  8 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/19Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/19Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/19Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/19Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_19:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             7      -1.57       2.12       2.55    0.832      -1.54       2.09       2.53    0.830
+T2 (K)             7         [1.40, 3.69]         [1.39, 3.68]
+PSFC (hPa)         8     -12.18      12.78      16.56    0.939     -12.21      12.81      16.61    0.938
+PSFC (hPa)         8        [8.38, 23.92]        [8.39, 24.02]
+RH (%)             7      -4.47       4.47       5.29    0.771      -4.54       4.54       5.34    0.771
+RH (%)             7         [3.02, 7.44]         [3.12, 7.49]
+Wind (m/s)         7      +9.13       9.13       9.69    0.365      +8.83       8.83       9.33    0.437
+Wind (m/s)         7        [7.27, 11.94]        [6.94, 11.25]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  CARACOLES             lat=-31.5194  lon=-68.9851  elev=  942m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_20:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/20Z
+Estaciones: 7
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_20:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_20:00:00
+  7 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/20Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/20Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/20Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/20Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_20:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             6      -1.32       1.73       2.38    0.863      -1.32       1.73       2.37    0.865
+T2 (K)             6         [0.82, 3.79]         [0.81, 3.77]
+PSFC (hPa)         7      -8.90       9.68      11.52    0.972      -8.89       9.67      11.51    0.972
+PSFC (hPa)         7        [6.58, 15.08]        [6.58, 15.04]
+RH (%)             6      -1.77       2.12       2.95    0.935      -1.81       2.08       2.97    0.933
+RH (%)             6         [0.68, 4.32]         [0.58, 4.46]
+Wind (m/s)         6      +7.66       7.66       8.25    0.249      +7.57       7.57       8.22    0.212
+Wind (m/s)         6        [5.80, 10.18]        [5.55, 10.29]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_21:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/21Z
+Estaciones: 7
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_21:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_21:00:00
+  7 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/21Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/21Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/21Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/21Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_21:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             6      -1.47       1.77       2.12    0.888      -1.46       1.76       2.09    0.891
+T2 (K)             6         [1.00, 2.97]         [1.00, 2.94]
+PSFC (hPa)         7      -9.07       9.71      11.78    0.971      -9.06       9.72      11.78    0.971
+PSFC (hPa)         7        [7.13, 15.48]        [7.14, 15.50]
+RH (%)             6      -0.80       3.18       3.70    0.740      -0.89       2.98       3.57    0.765
+RH (%)             6         [1.89, 5.28]         [1.72, 5.21]
+Wind (m/s)         6      +7.63       7.63       8.24    0.352      +7.36       7.36       7.97    0.363
+Wind (m/s)         6        [5.74, 11.01]        [5.46, 10.67]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_22:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/22Z
+Estaciones: 7
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_22:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_22:00:00
+  7 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/22Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/22Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/22Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/22Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_22:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             6      -2.34       2.34       2.68    0.910      -2.26       2.26       2.62    0.911
+T2 (K)             6         [1.50, 3.61]         [1.43, 3.54]
+PSFC (hPa)         7      -8.77       9.60      11.51    0.973      -8.73       9.60      11.48    0.973
+PSFC (hPa)         7        [6.64, 15.04]        [6.67, 14.97]
+RH (%)             6      +0.48       2.16       2.57    0.808      +0.22       1.92       2.32    0.844
+RH (%)             6         [1.30, 3.49]         [1.11, 3.14]
+Wind (m/s)         6      +7.41       7.41       8.78   -0.334      +7.55       7.55       8.82   -0.421
+Wind (m/s)         6        [4.51, 11.97]        [5.05, 11.84]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-07-31_23:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/23Z
+Estaciones: 7
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-07-31_23:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-07-31_23:00:00
+  7 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/23Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/23Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/23Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/23Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-07-31_23:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             6      -2.19       2.19       2.45    0.890      -2.19       2.19       2.47    0.885
+T2 (K)             6         [1.55, 3.49]         [1.49, 3.50]
+PSFC (hPa)         7      -9.67      10.42      12.50    0.972      -9.69      10.34      12.44    0.973
+PSFC (hPa)         7        [7.46, 16.25]        [7.43, 16.18]
+RH (%)             6      +0.02       2.39       3.31    0.039      +0.18       2.51       3.35    0.094
+RH (%)             6         [1.27, 5.12]         [1.31, 5.20]
+Wind (m/s)         6      +8.67       8.67      10.29   -0.666      +8.00       8.00       9.52   -0.796
+Wind (m/s)         6        [5.66, 13.89]        [5.76, 12.10]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+Validando: wrfout_d01_2026-08-01_00:00:00
+Nudged: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged
+Control: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control
+Salida: /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/24Z
+Estaciones: 7
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/nudged/wrfout_d01_2026-08-01_00:00:00
+  Leyendo /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/control/wrfout_d01_2026-08-01_00:00:00
+  7 estaciones procesadas en cada corrida
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/24Z/scatter_4panels.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/24Z/mapa_errores_t2.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/24Z/tabla_metricas.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/24Z/metricas_resumen.txt
+================================================================================
+VALIDACION WRF vs OBSERVACIONES - wrfout_d01_2026-08-01_00:00:00 prod4km
+================================================================================
+
+Variable           N     Bias N      MAE N     RMSE N      r N     Bias C      MAE C     RMSE C      r C
+
+IC95 (95% bootstrap) del RMSE por corrida (prod4km):
+Variable           N          IC95 RMSE N          IC95 RMSE C
+--------------------------------------------------------------------------------------------------------------------------------------------
+T2 (K)             6      -2.25       2.25       2.67    0.830      -2.25       2.25       2.67    0.839
+T2 (K)             6         [1.39, 3.94]         [1.35, 3.94]
+PSFC (hPa)         7      -8.58       9.58      11.43    0.975      -8.54       9.69      11.45    0.974
+PSFC (hPa)         7        [6.73, 15.21]        [6.82, 15.13]
+RH (%)             6      -0.94       3.29       3.80   -0.067      -1.11       3.58       3.93   -0.208
+RH (%)             6         [2.06, 5.28]         [2.43, 5.28]
+Wind (m/s)         6      +4.19       4.19       5.57   -0.025      +2.69       3.00       4.17    0.254
+Wind (m/s)         6         [2.26, 8.37]         [1.02, 6.35]
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+N = Nudged (obs_nudge_opt=1), C = Control (obs_nudge_opt=0)
+
+  VALLE_FERTIL          lat=-30.6335  lon=-67.4682  elev=  900m
+  INTA_SANMARTIN        lat=-31.5000  lon=-68.2500  elev=  600m
+  PUNTA_NEGRA           lat=-31.5192  lon=-68.8178  elev=  800m
+  ECOHUMUS              lat=-31.6500  lon=-68.3000  elev=  600m
+  ULLUM_EMBALSE         lat=-31.4667  lon=-68.6667  elev=  768m
+  INTA_POCITO           lat=-31.6500  lon=-68.5833  elev=  615m
+  CUESTA_Viento         lat=-30.1833  lon=-69.0667  elev= 1530m
+
+
+  Protocolo temporal: todas las estaciones con datos se asimilan (D3); sin hold-out espacial.
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/informe_evolucion_nudging.png
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/informe_evolucion_nudging.txt
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/tabla_evolutiva.json
+
+Informe de evolución del nudging en /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/errores_largo.csv
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/metricas_por_horizonte.csv
+  -> /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/metricas_por_tramo.csv
+Validacion completa.

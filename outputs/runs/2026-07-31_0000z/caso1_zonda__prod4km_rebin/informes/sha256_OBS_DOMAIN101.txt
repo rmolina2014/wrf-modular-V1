@@ -1,0 +1,5 @@
+OBS_DOMAIN101 reutilizado de /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km/nudged/OBS_DOMAIN101 (sin regenerar)
+esperado_manifest_REF=4111e3ebc7bbfc53a0849bce922002f1e37d7e7bd6e455980ee7f5e74d2f3386
+input=4111e3ebc7bbfc53a0849bce922002f1e37d7e7bd6e455980ee7f5e74d2f3386
+nudged=4111e3ebc7bbfc53a0849bce922002f1e37d7e7bd6e455980ee7f5e74d2f3386
+resultado=OBS_IGUAL

@@ -1,0 +1,14 @@
+{
+  "etiqueta": "real",
+  "comando": "./real.exe",
+  "cwd": "/home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/real",
+  "inicio": "2026-11-27 07:26:24",
+  "fin": "2026-11-27 07:26:30",
+  "elapsed_wall_s": 6.01,
+  "user_s": 5.41,
+  "system_s": 0.4,
+  "maximum_resident_set_size_kbytes": 902092,
+  "exit_status": 0,
+  "terminado_por_senal": null,
+  "cortado_por": null
+}

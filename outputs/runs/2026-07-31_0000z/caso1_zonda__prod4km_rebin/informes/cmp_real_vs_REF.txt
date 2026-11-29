@@ -1,0 +1,9 @@
+real.exe nuevo: /home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/real.exe
+wrfinput_d01:
+  cmp=DIFIERE (anotado, no bloqueante)
+d8512e014125bc9e47c376abd32a15331cbecdf66073f666564611ebc9fcad2f  /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km/real/wrfinput_d01
+5a3467a97be5cc765313254d9daca9b681de2c63bd534cebc5a2a8ec5301a674  /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/real/wrfinput_d01
+wrfbdy_d01:
+  cmp=IGUAL
+24ec1e93c6361f367e5c1033559f1eb6f3d939528b3843aa93769d722a95776b  /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km/real/wrfbdy_d01
+24ec1e93c6361f367e5c1033559f1eb6f3d939528b3843aa93769d722a95776b  /home/pgich/wrf-modular-V1/outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km_rebin/real/wrfbdy_d01
