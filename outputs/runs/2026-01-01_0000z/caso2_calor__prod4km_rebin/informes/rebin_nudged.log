@@ -1,0 +1,5 @@
+2026-12-03T17:54:06 nudged: preparado (binario=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/wrf.exe, tablas=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/test/em_real)
+2026-12-03T17:54:06 nudged: lanzado con ./wrf.exe (1 tarea, OMP=1)
+2026-12-03T20:50:09 nudged: time file: {'etiqueta': 'nudged', 'comando': './wrf.exe', 'cwd': '/home/pgich/wrf-modular-V1/outputs/runs/2026-01-01_0000z/caso2_calor__prod4km_rebin/nudged', 'inicio': '2026-12-03 17:54:06', 'fin': '2026-12-03 20:49:49', 'elapsed_wall_s': 10542.43, 'user_s': 10238.99, 'system_s': 302.19, 'maximum_resident_set_size_kbytes': 1436480, 'exit_status': 0, 'terminado_por_senal': None, 'cortado_por': None}
+2026-12-03T20:50:10 nudged: OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-01-01_0000z/caso2_calor__prod4km_rebin/nudged_manifest_detalle_rebin.json
+2026-12-03T20:50:10 nudged: limpieza de symlinks/tablas generadas OK

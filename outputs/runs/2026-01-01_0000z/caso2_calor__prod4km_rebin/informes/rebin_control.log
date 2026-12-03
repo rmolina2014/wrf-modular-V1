@@ -1,0 +1,5 @@
+2026-12-03T15:00:03 control: preparado (binario=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/wrf.exe, tablas=/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/test/em_real)
+2026-12-03T15:00:03 control: lanzado con ./wrf.exe (1 tarea, OMP=1)
+2026-12-03T17:54:06 control: time file: {'etiqueta': 'control', 'comando': './wrf.exe', 'cwd': '/home/pgich/wrf-modular-V1/outputs/runs/2026-01-01_0000z/caso2_calor__prod4km_rebin/control', 'inicio': '2026-12-03 15:00:03', 'fin': '2026-12-03 17:53:39', 'elapsed_wall_s': 10416.43, 'user_s': 10116.21, 'system_s': 299.0, 'maximum_resident_set_size_kbytes': 1397852, 'exit_status': 0, 'terminado_por_senal': None, 'cortado_por': None}
+2026-12-03T17:54:06 control: OK -> /home/pgich/wrf-modular-V1/outputs/runs/2026-01-01_0000z/caso2_calor__prod4km_rebin/control_manifest_detalle_rebin.json
+2026-12-03T17:54:06 control: limpieza de symlinks/tablas generadas OK

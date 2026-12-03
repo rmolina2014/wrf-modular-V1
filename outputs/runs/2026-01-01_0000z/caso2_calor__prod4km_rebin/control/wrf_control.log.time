@@ -1,0 +1,14 @@
+{
+  "etiqueta": "control",
+  "comando": "./wrf.exe",
+  "cwd": "/home/pgich/wrf-modular-V1/outputs/runs/2026-01-01_0000z/caso2_calor__prod4km_rebin/control",
+  "inicio": "2026-12-03 15:00:03",
+  "fin": "2026-12-03 17:53:39",
+  "elapsed_wall_s": 10416.43,
+  "user_s": 10116.21,
+  "system_s": 299.0,
+  "maximum_resident_set_size_kbytes": 1397852,
+  "exit_status": 0,
+  "terminado_por_senal": null,
+  "cortado_por": null
+}

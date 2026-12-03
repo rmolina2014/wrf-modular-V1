@@ -1,0 +1,37 @@
+{
+  "caso": "caso2_calor__prod4km_rebin",
+  "brazo": "control",
+  "referencia": "/home/pgich/wrf-modular-V1/outputs/runs/2026-01-01_0000z/caso2_calor__prod4km",
+  "creado": "2026-12-03T17:54:06",
+  "comando_wrf": "./wrf.exe",
+  "procesos_mpi": 1,
+  "omp_num_threads": 1,
+  "tiles": "1x1",
+  "binario": "/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/wrf.exe",
+  "binario_sha256": "91283460023d25d751ad7c6fc479624e126be0cc3308b23a284b2298084643b3",
+  "wrfout_first": "wrfout_d01_2025-12-31_12:00:00",
+  "wrfout_last": "wrfout_d01_2026-01-02_00:00:00",
+  "wrfout_count": 37,
+  "elapsed_wall_s": 10416.43,
+  "user_s": 10116.21,
+  "system_s": 299.0,
+  "maximum_resident_set_size_kbytes": 1397852,
+  "exit_status": 0,
+  "terminado_por_senal": null,
+  "cortado_por": null,
+  "monitor": {
+    "resultado": "completado",
+    "pasos_registrados": 8640,
+    "pasos_esperados": 8640,
+    "media_s_por_paso": 1.1827,
+    "primer_paso_s": 5.66286,
+    "proyeccion_h": 2.839,
+    "peak_rss_kbytes": 1397852,
+    "peak_threads": 1,
+    "elapsed_wall_s": 10421.2
+  },
+  "sanidad": {
+    "2025-12-31_12:00:00": "OK",
+    "2026-01-02_00:00:00": "OK"
+  }
+}

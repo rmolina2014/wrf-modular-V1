@@ -1,0 +1,5 @@
+control: ignoradas las lineas history_outname (ruta obligatoria _rebin)
+control: resto del namelist identico = True
+nudged: ignoradas las lineas history_outname (ruta obligatoria _rebin)
+nudged: resto del namelist identico = True
+namelist.wps identico = True

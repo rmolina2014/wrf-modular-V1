@@ -1,0 +1,8 @@
+wrfinput_d01:
+  cmp=IGUAL
+4bc41aba621c174a06404b94d06886ebf9740d378c7534d74cfb84b34068bf0b  /home/pgich/wrf-modular-V1/outputs/runs/2026-01-01_0000z/caso2_calor__prod4km/real/wrfinput_d01
+4bc41aba621c174a06404b94d06886ebf9740d378c7534d74cfb84b34068bf0b  /home/pgich/wrf-modular-V1/outputs/runs/2026-01-01_0000z/caso2_calor__prod4km_rebin/real/wrfinput_d01
+wrfbdy_d01:
+  cmp=IGUAL
+04a84de065705a94c9c062c5ec9c7cf100b3d4d7332538d16e894a3b29c6bc86  /home/pgich/wrf-modular-V1/outputs/runs/2026-01-01_0000z/caso2_calor__prod4km/real/wrfbdy_d01
+04a84de065705a94c9c062c5ec9c7cf100b3d4d7332538d16e894a3b29c6bc86  /home/pgich/wrf-modular-V1/outputs/runs/2026-01-01_0000z/caso2_calor__prod4km_rebin/real/wrfbdy_d01

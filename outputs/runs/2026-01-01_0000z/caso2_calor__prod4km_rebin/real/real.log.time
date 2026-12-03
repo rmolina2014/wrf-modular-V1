@@ -1,0 +1,14 @@
+{
+  "etiqueta": "real",
+  "comando": "./real.exe",
+  "cwd": "/home/pgich/wrf-modular-V1/outputs/runs/2026-01-01_0000z/caso2_calor__prod4km_rebin/real",
+  "inicio": "2026-12-03 14:59:56",
+  "fin": "2026-12-03 15:00:02",
+  "elapsed_wall_s": 6.0,
+  "user_s": 5.09,
+  "system_s": 0.35,
+  "maximum_resident_set_size_kbytes": 906252,
+  "exit_status": 0,
+  "terminado_por_senal": null,
+  "cortado_por": null
+}

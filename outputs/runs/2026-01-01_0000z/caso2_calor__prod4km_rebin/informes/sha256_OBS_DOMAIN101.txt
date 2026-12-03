@@ -1,0 +1,2 @@
+8ff3752a5efadbd97414089ab82ce1bd64253a1295c68b54178b91f1f5b80986  /home/pgich/wrf-modular-V1/outputs/runs/2026-01-01_0000z/caso2_calor__prod4km_rebin/input/OBS_DOMAIN101
+8ff3752a5efadbd97414089ab82ce1bd64253a1295c68b54178b91f1f5b80986  /home/pgich/wrf-modular-V1/outputs/runs/2026-01-01_0000z/caso2_calor__prod4km_rebin/nudged/OBS_DOMAIN101
