@@ -262,7 +262,7 @@ def generar_littler_desde_json(json_path, output_dir, start_dt=None, run_hours=2
 
 
 def generar_obsdomain(df, output_dir, run_dir, no_copiar=False,
-                       asimilar_todas=True, t_max=None):
+                       asimilar_todas=True, t_max=None, estaciones=None):
     """Convierte el DataFrame validado a OBS_DOMAIN101 y lo copia al directorio de corrida.
 
     `asimilar_todas=True` (protocolo de separacion temporal, D3): se asimilan las
@@ -271,6 +271,13 @@ def generar_obsdomain(df, output_dir, run_dir, no_copiar=False,
     `t_max` (UTC): ninguna observacion posterior a t0 entra a OBS_DOMAIN101.
     """
     logger.info("Paso 3: Generando OBS_DOMAIN101...")
+    if estaciones:
+        pedidas = [e.strip() for e in estaciones.split(",") if e.strip()]
+        faltan = sorted(set(pedidas) - set(df["estacion"]))
+        if faltan:
+            raise ValueError(f"--estaciones: sin datos en la ventana para {faltan}")
+        df = df[df["estacion"].isin(pedidas)]
+        logger.info(f"  Se asimilan solo: {', '.join(pedidas)} ({len(df)} registros)")
     obsdomain_path = str(output_dir / "OBS_DOMAIN101")
 
     writer = ObsNudWriter(config_estaciones_path=str(ESTACIONES_JSON))
@@ -577,6 +584,7 @@ def pipeline(args):
         obsdomain = generar_obsdomain(
             df, obsdomain_dir, run_dir, args.prepare_only,
             asimilar_todas=not getattr(args, "holdout", False), t_max=t0,
+            estaciones=args.estaciones,
         )
         _t = _marcar("obs_littler_obsdomain", _t)
 
@@ -902,6 +910,9 @@ Ejemplos:
                         help="Horizonte de pronostico libre desde t0 (h); para validacion por horizonte/tramo")
     parser.add_argument("--t0", default=None,
                         help="ISO8601 del fin de asimilacion (default: start + asim_hours). Ej: 2026-07-31T00:00:00Z")
+    parser.add_argument("--estaciones", default=None,
+                        help="Estaciones a asimilar, separadas por coma (default: todas). "
+                             "No cambia las estaciones usadas en la validacion.")
     parser.add_argument("--holdout", action="store_true",
                         help="Mantener hold-out espacial (rol='evaluacion' no se asimila). "
                              "Default: asimilar todas las estaciones (protocolo temporal, D3)")

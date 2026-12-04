@@ -1,5 +1,5 @@
 {
-  "descripcion": "Casos oficiales (4) - protocolo de separacion temporal (asimilacion previa a t0 + pronostico libre 24 h)",
+  "descripcion": "Casos oficiales (5) - protocolo de separacion temporal (asimilacion previa a t0 + pronostico libre 24 h)",
   "configuracion_comun": {
     "hora_ciclo": "00",
     "ventana_asimilacion_h": 12,
@@ -70,6 +70,18 @@
       "fuente": "gfs_aws",
       "resultados_dir": "outputs/runs/2026-09-24_0000z/sanjuan_0924",
       "informe": "outputs/informes/oficiales/informe_caso4_sanjuan_0924_20260924.md"
+    },
+    {
+      "id": "caso5_tormenta",
+      "num": 5,
+      "fecha": "2026-12-01",
+      "t0": "2026-12-01T00:00:00Z",
+      "evento": "calor_tormenta",
+      "titulo": "Caso 5 - Calor, tormenta y viento sur (Valle del Tulum)",
+      "descripcion": "Calor, tormentas fuertes con granizo e ingreso de viento sur el 01/12/2026",
+      "fuente": "gfs_aws",
+      "resultados_dir": "outputs/runs/2026-12-01_0000z/caso5_tormenta",
+      "informe": "outputs/informes/oficiales/informe_caso5_tormenta_20261201.md"
     }
   ]
 }

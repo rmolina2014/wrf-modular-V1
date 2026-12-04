@@ -1,0 +1,152 @@
+{
+  "fecha_consulta_local": "2026-11-30",
+  "temp_total": 1,
+  "temp_validos": 1,
+  "hum_total": 1,
+  "hum_validos": 1,
+  "primer_registro": {
+    "unix": "1796018400",
+    "utc": "2026-11-30 06:00:00",
+    "local": "2026-11-30 03:00:00"
+  },
+  "ultimo_registro": {
+    "unix": "1796018400",
+    "utc": "2026-11-30 06:00:00",
+    "local": "2026-11-30 03:00:00"
+  },
+  "crudo": {
+    "code": 0,
+    "data": {
+      "outdoor": {
+        "temperature": {
+          "unit": "℃",
+          "list": {
+            "1796018400": "27.7"
+          }
+        },
+        "feels_like": {
+          "unit": "℃",
+          "list": {
+            "1796018400": "27.8"
+          }
+        },
+        "app_temp": {
+          "unit": "℃",
+          "list": {
+            "1796018400": "27.8"
+          }
+        },
+        "dew_point": {
+          "unit": "℃",
+          "list": {
+            "1796018400": "14.7"
+          }
+        },
+        "vpd": {
+          "unit": "inHg",
+          "list": {
+            "1796018400": "0.603"
+          }
+        },
+        "humidity": {
+          "unit": "%",
+          "list": {
+            "1796018400": "45"
+          }
+        }
+      },
+      "wind": {
+        "wind_speed": {
+          "unit": "km/h",
+          "list": {
+            "1796018400": "7.2"
+          }
+        },
+        "wind_gust": {
+          "unit": "km/h",
+          "list": {
+            "1796018400": "11.2"
+          }
+        },
+        "wind_direction": {
+          "unit": "º",
+          "list": {
+            "1796018400": "143"
+          }
+        }
+      },
+      "pressure": {
+        "relative": {
+          "unit": "hPa",
+          "list": {
+            "1796018400": "1014.9"
+          }
+        },
+        "absolute": {
+          "unit": "hPa",
+          "list": {
+            "1796018400": "934.3"
+          }
+        }
+      },
+      "rainfall": {
+        "rain_rate": {
+          "unit": "mm/hr",
+          "list": {
+            "1796018400": "0.0"
+          }
+        },
+        "daily": {
+          "unit": "mm",
+          "list": {
+            "1796018400": "0.0"
+          }
+        },
+        "event": {
+          "unit": "mm",
+          "list": {
+            "1796018400": "0.0"
+          }
+        },
+        "1_hour": {
+          "unit": "mm",
+          "list": {
+            "1796018400": "0.0"
+          }
+        },
+        "weekly": {
+          "unit": "mm",
+          "list": {
+            "1796018400": "0.0"
+          }
+        },
+        "monthly": {
+          "unit": "mm",
+          "list": {
+            "1796018400": "32.0"
+          }
+        },
+        "yearly": {
+          "unit": "mm",
+          "list": {
+            "1796018400": "368.8"
+          }
+        }
+      },
+      "solar_and_uvi": {
+        "solar": {
+          "unit": "W/m²",
+          "list": {
+            "1796018400": "0.0"
+          }
+        },
+        "uvi": {
+          "unit": "",
+          "list": {
+            "1796018400": "0"
+          }
+        }
+      }
+    }
+  }
+}

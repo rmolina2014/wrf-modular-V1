@@ -1,0 +1,148 @@
+diff --git a/config/casos_oficiales.json b/config/casos_oficiales.json
+index 189f036..abedda1 100644
+--- a/config/casos_oficiales.json
++++ b/config/casos_oficiales.json
+@@ -1,5 +1,5 @@
+ {
+-  "descripcion": "Casos oficiales (4) - protocolo de separacion temporal (asimilacion previa a t0 + pronostico libre 24 h)",
++  "descripcion": "Casos oficiales (5) - protocolo de separacion temporal (asimilacion previa a t0 + pronostico libre 24 h)",
+   "configuracion_comun": {
+     "hora_ciclo": "00",
+     "ventana_asimilacion_h": 12,
+@@ -70,6 +70,18 @@
+       "fuente": "gfs_aws",
+       "resultados_dir": "outputs/runs/2026-09-24_0000z/sanjuan_0924",
+       "informe": "outputs/informes/oficiales/informe_caso4_sanjuan_0924_20260924.md"
++    },
++    {
++      "id": "caso5_tormenta",
++      "num": 5,
++      "fecha": "2026-12-01",
++      "t0": "2026-12-01T00:00:00Z",
++      "evento": "calor_tormenta",
++      "titulo": "Caso 5 - Calor, tormenta y viento sur (Valle del Tulum)",
++      "descripcion": "Calor, tormentas fuertes con granizo e ingreso de viento sur el 01/12/2026",
++      "fuente": "gfs_aws",
++      "resultados_dir": "outputs/runs/2026-12-01_0000z/caso5_tormenta",
++      "informe": "outputs/informes/oficiales/informe_caso5_tormenta_20261201.md"
+     }
+   ]
+ }
+diff --git a/pipeline_wrf.py b/pipeline_wrf.py
+index 6888937..c217e31 100644
+--- a/pipeline_wrf.py
++++ b/pipeline_wrf.py
+@@ -255,7 +255,7 @@ def generar_littler_desde_json(json_path, output_dir, start_dt=None, run_hours=2
+ 
+ 
+ def generar_obsdomain(df, output_dir, run_dir, no_copiar=False,
+-                       asimilar_todas=True, t_max=None):
++                       asimilar_todas=True, t_max=None, estaciones=None):
+     """Convierte el DataFrame validado a OBS_DOMAIN101 y lo copia al directorio de corrida.
+ 
+     `asimilar_todas=True` (protocolo de separacion temporal, D3): se asimilan las
+@@ -264,6 +264,13 @@ def generar_obsdomain(df, output_dir, run_dir, no_copiar=False,
+     `t_max` (UTC): ninguna observacion posterior a t0 entra a OBS_DOMAIN101.
+     """
+     logger.info("Paso 3: Generando OBS_DOMAIN101...")
++    if estaciones:
++        pedidas = [e.strip() for e in estaciones.split(",") if e.strip()]
++        faltan = sorted(set(pedidas) - set(df["estacion"]))
++        if faltan:
++            raise ValueError(f"--estaciones: sin datos en la ventana para {faltan}")
++        df = df[df["estacion"].isin(pedidas)]
++        logger.info(f"  Se asimilan solo: {', '.join(pedidas)} ({len(df)} registros)")
+     obsdomain_path = str(output_dir / "OBS_DOMAIN101")
+ 
+     writer = ObsNudWriter(config_estaciones_path=str(ESTACIONES_JSON))
+@@ -570,6 +577,7 @@ def pipeline(args):
+         obsdomain = generar_obsdomain(
+             df, obsdomain_dir, run_dir, args.prepare_only,
+             asimilar_todas=not getattr(args, "holdout", False), t_max=t0,
++            estaciones=args.estaciones,
+         )
+         _t = _marcar("obs_littler_obsdomain", _t)
+ 
+@@ -895,6 +903,9 @@ Ejemplos:
+                         help="Horizonte de pronostico libre desde t0 (h); para validacion por horizonte/tramo")
+     parser.add_argument("--t0", default=None,
+                         help="ISO8601 del fin de asimilacion (default: start + asim_hours). Ej: 2026-07-31T00:00:00Z")
++    parser.add_argument("--estaciones", default=None,
++                        help="Estaciones a asimilar, separadas por coma (default: todas). "
++                             "No cambia las estaciones usadas en la validacion.")
+     parser.add_argument("--holdout", action="store_true",
+                         help="Mantener hold-out espacial (rol='evaluacion' no se asimila). "
+                              "Default: asimilar todas las estaciones (protocolo temporal, D3)")
+diff --git a/scripts/analisis/compara_tulum.py b/scripts/analisis/compara_tulum.py
+new file mode 100644
+index 0000000..a88194b
+--- /dev/null
++++ b/scripts/analisis/compara_tulum.py
+@@ -0,0 +1,67 @@
++"""Compara, para un caso,  Control, A (asimila todas) y B (asimila solo Valle del Tulum),
++validando unicamente en las estaciones del Tulum.
++Uso (desde la raiz del repo): python scripts/analisis/compara_tulum.py --caso 5"""
++from pathlib import Path
++import argparse
++import json
++import sys
++import numpy as np
++import pandas as pd
++
++ROOT = Path(__file__).resolve().parents[2]
++ap = argparse.ArgumentParser()
++ap.add_argument("--caso", type=int, default=5)
++NUM = ap.parse_args().caso
++CASOS = json.loads((ROOT / "config" / "casos_oficiales.json").read_text(encoding="utf-8"))["casos"]
++CASO = next(c for c in CASOS if c["num"] == NUM)
++DIR = ROOT / CASO["resultados_dir"]
++TULUM = ["INTA_POCITO", "ECOHUMUS", "INTA_SANMARTIN"]
++CLAVE = ["horizonte_h", "estacion", "variable"]
++TRAMOS = [("+1-24h", 1, 24), ("+1-6h", 1, 6), ("+7-12h", 7, 12), ("+13-24h", 13, 24)]
++
++
++def leer(nombre):
++    ruta = DIR.parent / nombre / "errores_largo.csv"
++    if not ruta.exists():
++        return None
++    d = pd.read_csv(ruta).dropna(subset=["obs", "nudged", "control"])
++    return d[d.estacion.isin(TULUM)]
++
++
++def rmse(x, col):
++    return np.sqrt(((x[col] - x.obs) ** 2).mean())
++
++
++a = leer(DIR.name)
++b = leer(f"{DIR.name}__tulum")
++if a is None:
++    sys.exit(f"Falta la corrida con todas las estaciones ({DIR.name}).")
++if b is None:
++    print(f"AVISO: falta {DIR.name}__tulum; se muestra solo la linea base (Control y A).\n")
++    d = a.rename(columns={"nudged": "A"})
++else:
++    d = a.rename(columns={"nudged": "A"}).merge(
++        b[CLAVE + ["nudged", "control"]].rename(columns={"nudged": "B", "control": "control_b"}), on=CLAVE)
++    dif = (d.control - d.control_b).abs().groupby(d.variable).max()
++    print("Diferencia maxima entre los dos controles (deberia ser ~0):")
++    print(dif.to_string(), "\n")
++
++filas = []
++for v in ["t2", "rh", "wspd", "psfc"]:
++    for tramo, ini, fin in TRAMOS:
++        x = d[(d.variable == v) & d.horizonte_h.between(ini, fin)]
++        if x.empty:
++            continue
++        f = dict(variable=v, tramo=tramo, n=len(x), estaciones=x.estacion.nunique(),
++                 RMSE_C=rmse(x, "control"), RMSE_A=rmse(x, "A"))
++        f["mejora_A_pct"] = 100 * (1 - f["RMSE_A"] / f["RMSE_C"])
++        if b is not None:
++            f["RMSE_B"] = rmse(x, "B")
++            f["mejora_B_pct"] = 100 * (1 - f["RMSE_B"] / f["RMSE_C"])
++        filas.append(f)
++res = pd.DataFrame(filas)
++print(res.round(3).to_string(index=False))
++salida = ROOT / "outputs" / "analisis" / f"caso{NUM}_tulum.csv"
++salida.parent.mkdir(parents=True, exist_ok=True)
++res.to_csv(salida, index=False)
++print("\nGuardado:", salida)
