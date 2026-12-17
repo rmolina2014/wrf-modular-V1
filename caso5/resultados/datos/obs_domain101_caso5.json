@@ -1,0 +1,32 @@
+{
+  "fuente": "data/raw/obs_flat_20261202.json",
+  "ventana": [
+    "2026-12-01 12:00:00",
+    "2026-12-02 00:00:00"
+  ],
+  "t_max": "2026-12-02 00:00:00",
+  "A": {
+    "estaciones": [
+      "CARACOLES",
+      "CUESTA_Viento",
+      "ECOHUMUS",
+      "INTA_POCITO",
+      "INTA_SANMARTIN",
+      "PUNTA_NEGRA",
+      "ULLUM_EMBALSE",
+      "VALLE_FERTIL"
+    ],
+    "bloques": 1031,
+    "archivo": "/home/pgich/wrf-modular-V1/caso5/resultados/A/input/OBS_DOMAIN101"
+  },
+  "B": {
+    "estaciones": [
+      "ECOHUMUS",
+      "INTA_POCITO",
+      "INTA_SANMARTIN"
+    ],
+    "bloques": 316,
+    "archivo": "/home/pgich/wrf-modular-V1/caso5/resultados/B/input/OBS_DOMAIN101"
+  },
+  "B_subconjunto_exacto_de_A": true
+}

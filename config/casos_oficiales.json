@@ -72,16 +72,16 @@
       "informe": "outputs/informes/oficiales/informe_caso4_sanjuan_0924_20260924.md"
     },
     {
-      "id": "caso5_tormenta",
+      "id": "caso5_frente",
       "num": 5,
-      "fecha": "2026-12-01",
-      "t0": "2026-12-01T00:00:00Z",
-      "evento": "calor_tormenta",
-      "titulo": "Caso 5 - Calor, tormenta y viento sur (Valle del Tulum)",
-      "descripcion": "Calor, tormentas fuertes con granizo e ingreso de viento sur el 01/12/2026",
+      "fecha": "2026-12-02",
+      "t0": "2026-12-02T00:00:00Z",
+      "evento": "frente_viento_sur",
+      "titulo": "Caso 5 - Frente de viento sur (Valle del Tulum)",
+      "descripcion": "Pasaje de frente con viento sur y caída de temperatura el 01/12/2026 (21:35-22:15 UTC), asimilado en la ventana previa a t0 = 02/12 00 UTC",
       "fuente": "gfs_aws",
-      "resultados_dir": "outputs/runs/2026-12-01_0000z/caso5_tormenta",
-      "informe": "outputs/informes/oficiales/informe_caso5_tormenta_20261201.md"
+      "resultados_dir": "outputs/runs/2026-12-02_0000z/caso5_frente",
+      "informe": "outputs/informes/oficiales/informe_caso5_frente_20261202.md"
     }
   ]
 }

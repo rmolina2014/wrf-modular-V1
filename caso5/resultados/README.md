@@ -1,7 +1,8 @@
 # Resultados
 
-**Estado:** parcial. El Caso 5 se detuvo antes de WRF por cobertura insuficiente de
-INTA_POCITO y por espacio libre menor a 50 GB.
+**Estado: COMPLETADO (17/12/2026).** Se ejecutaron WPS, `real.exe`, control C, nudged A y
+nudged B; pasaron validación +1 a +24 h, protocolo temporal y `compara_tulum.py`.
+`t0 = 2026-12-02 00 UTC`. Informe completo: `informe_final.md`.
 
 ## Contenido
 
@@ -9,27 +10,36 @@ INTA_POCITO y por espacio libre menor a 50 GB.
 |---|---|
 | `datos/ecowitt_historico_20261130.csv` | Crudo EcoWitt del 30/11/2026 |
 | `datos/ecowitt_historico_20261201.csv` | Crudo EcoWitt del 01/12/2026 |
-| `datos/ecowitt_historico_20261201_ventana.csv` | Fusión 30/11 + 01/12 en UTC (fuente del caso) |
-| `datos/obs_flat_20261201.json` | Observaciones planas usadas por el pipeline (3.899 registros) |
+| `datos/ecowitt_historico_20261201_ventana.csv` | Fusión 30/11 + 01/12 (t0 = 01/12, descartado) |
+| `datos/obs_flat_20261201.json` | obs_flat de t0 = 01/12 (3.899 registros, descartado) |
+| `datos/ecowitt_historico_20261202_ventana.csv` | Fusión 01/12 + 02/12 en UTC (fuente del caso) |
+| `datos/obs_flat_20261202.json` | obs_flat de t0 = 02/12 (4.027 registros, 8 estaciones) |
+| `datos/obs_domain101_caso5.csv` | Bloques y cobertura de A y B en la asimilación |
+| `datos/obs_domain101_caso5.json` | Metadatos de los `OBS_DOMAIN101` generados |
 | `datos/cobertura_estaciones.csv` | Cobertura por estación, variable y ventana |
-| `datos/pocito_cobertura_30d.csv` | Cobertura diaria de INTA_POCITO en los últimos 30 días |
+| `datos/cobertura_t0_0102_03.csv` | Cobertura para t0 = 01/12, 02/12 y 03/12 |
+| `datos/gfs_disponibilidad.csv` | Disponibilidad y tamaño de los ciclos GFS |
+| `datos/pocito_cobertura_30d.csv` | Cobertura diaria de INTA_POCITO en 30 días |
 | `datos/pocito_verificacion_resumen.json` | Reintento de descarga y resumen de POCITO |
 | `datos/pocito_reintento_20261130.json` | Crudo del reintento del 30/11 |
 | `datos/pocito_reintento_20261201.json` | Crudo del reintento del 01/12 |
-| `datos/ecowitt_historico_20261202.csv` | Crudo EcoWitt del 02/12/2026 |
 | `datos/ecowitt_historico_20261203.csv` | Crudo EcoWitt del 03/12/2026 |
 | `datos/series_horarias_20261201_20261204.csv` | Serie horaria 01–04/12 (todas las estaciones) |
 | `datos/series_horarias/<EST>.csv` | Serie horaria completa por estación |
 | `datos/series_3h_todas_20261201_20261204.csv` | Serie cada 3 h para lectura rápida |
 | `datos/resumen_estaciones_0104.csv` | Resumen y métricas del frente por estación |
-| `datos/cobertura_t0_0102_03.csv` | Cobertura para t0 = 01/12, 02/12 y 03/12 |
-| `datos/gfs_disponibilidad.csv` | Disponibilidad y tamaño de los ciclos GFS |
+| `A/input/OBS_DOMAIN101` | Observaciones asimiladas por A (1.031 bloques, 8 estaciones) |
+| `B/input/OBS_DOMAIN101` | Observaciones asimiladas por B (316 bloques, 3 estaciones; B ⊂ A) |
 | `analisis_0104.md` | Informe de series, frente, cobertura y GFS |
-| `logs/dry_run_caso5.log` | Log del dry-run |
-| `logs/verifica_pocito.log` | Log de la verificación de POCITO |
-| `informe_final.md` | Informe parcial y bloqueos |
-| `A/`, `B/`, `comparacion/` | Pendientes: no hay corridas |
+| `logs/` | Logs del dry-run y de la verificación de POCITO |
+| `comparacion/comparacion_caso5.txt` | RMSE C/A/B, mejoras y hora de caída de 5 °C |
+| `informe_final.md` | Informe final del caso ejecutado |
 
-Los `wrfout` no se copian; cuando existan quedarán en
-`outputs/runs/2026-12-01_0000z/caso5_tormenta__prod4km/{control,nudged}` y
-`outputs/runs/2026-12-01_0000z/caso5_tormenta__prod4km_tulum/nudged`.
+Los `wrfout` no se copian; quedan en:
+
+- `outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/`
+- `outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/`
+- `outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/`
+
+Manifiestos, logs de validación y protocolo temporal quedan en `informes/` dentro de esos
+directorios de corrida.

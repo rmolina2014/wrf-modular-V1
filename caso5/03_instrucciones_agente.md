@@ -1,5 +1,15 @@
 # Instrucciones: Caso 5 a 4 km (Valle del Tulum, 01/12/2026)
 
+> **Actualización 04/12/2026 (prevalece sobre lo siguiente):** por cobertura de
+> INTA_POCITO, el caso pasa a **t0 = 2026-12-02 00:00 UTC** (arranque 2026-12-01 12:00,
+> fin 2026-12-03 00:00), evento `frente_viento_sur` (frente del 01/12 21:35–22:15 UTC).
+> **A** asimila las 8 estaciones con datos, incluida INTA_POCITO; **B** asimila ECOHUMUS,
+> INTA_POCITO e INTA_SANMARTIN. El usuario autorizó asimilar POCITO (39,3 %) e
+> INTA_SANMARTIN (47,6 %) por debajo del 70 %, documentando que después de las 21:50 UTC
+> B depende solo de ECOHUMUS. Los directorios son
+> `outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/` y
+> `outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/`. Ver `01_diseno.md`.
+
 Sos un agente en la PC Linux con WRF. Ejecutá el Caso 5 en la rama `prod4km` del repositorio
 wrf-modular-V1. Todo lo que documentes va en `caso5/` (raíz del repo). Guardá este texto como
 `caso5/03_instrucciones_agente.md`, reemplazando la versión anterior.

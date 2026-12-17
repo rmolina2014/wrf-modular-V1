@@ -1,36 +1,93 @@
-# Verificaciones (04/12/2026, sin ejecutar WRF)
+# Verificaciones (actualizado 17/12/2026, WRF ejecutado)
+
+## Estado del caso
+
+- **Ejecutado y completado** el 17/12/2026. Ver `resultados/informe_final.md`.
+- **t0 = 2026-12-02 00:00 UTC**, arranque 2026-12-01 12:00 UTC, fin 2026-12-03 00:00 UTC,
+  `run_hours = 36`, asimilación de 12 h y evaluación +1 a +24 h.
+- Evento: frente de viento sur del **01/12 21:35–22:15 UTC**, sin lluvia en las estaciones
+  del valle. Queda dentro de la ventana de asimilación.
+- `config/casos_oficiales.json`: `caso5_frente`, fecha 2026-12-02, evento `frente_viento_sur`,
+  `resultados_dir = outputs/runs/2026-12-02_0000z/caso5_frente`.
+- Rama `prod4km`, HEAD `5f6490f`, sin `git add -A`, `git clean`, `git stash` ni `git checkout .`.
 
 ## Probado
 
-- Rama `prod4km`, HEAD `459db8e`, sin `add` ni commit.
-- `git apply --check caso5/caso5_tulum.patch` → exit 0.
-- `git apply caso5/caso5_tulum.patch` → exit 0. Toca 3 archivos:
-  `config/casos_oficiales.json`, `pipeline_wrf.py` y `scripts/analisis/compara_tulum.py`.
-  El cambio de `--estaciones` en `pipeline_wrf.py` corresponde al flujo de 15 km y no se usa
-  en la secuencia `prod4km`; se aplicó porque no chocó con la rama.
-- El Caso 5 quedó definido en `config/casos_oficiales.json`:
-  `caso5_tormenta`, fecha 2026-12-01, t0 2026-12-01T00:00:00Z, evento `calor_tormenta`.
-- `scripts/analisis/compara_tulum.py` compila (`py_compile`), pero todavía espera los nombres
-  de carpeta del flujo de 15 km. Falta agregarle `--dir-a`/`--dir-b` antes de la comparación.
-- `python -m src.casos.run_casos --solo 5 --dry-run` → exit 0.
-  EcoWitt 30/11 y 01/12 descargados; GFS 30/11 12Z disponible en AWS.
-  Resultado del dry-run: `obs dia=1963 ventana=988 estaciones=7`.
-- `data/raw/obs_flat_20261201.json` generado con `run_casos.generar_obs_flat` desde
-  `ecowitt_historico_20261201_ventana.csv`: 3.899 registros, 8 estaciones.
-- Cobertura por estación calculada y guardada en `resultados/datos/cobertura_estaciones.csv`.
-  En la ventana de asimilación 7 estaciones tienen datos (144/145); INTA_SANMARTIN tiene
-  120/145 en temp/humedad/viento y 144/145 en presión. INTA_POCITO tiene 0/145.
-- Verificación acotada de INTA_POCITO (`caso5/scripts/verifica_pocito.py`):
-  - Reintento único de descarga para 30/11 y 01/12: `30/11 = 1 registro (06:00 UTC)`;
-    `01/12 = 57 registros (14:40 a 21:50 UTC)`. No se recuperó el hueco de asimilación.
-  - Los timestamps del crudo son UTC: `hora_unix` (epoch) y `fecha_hora` coinciden. El API
-    consulta por día local ART (03:00 UTC a 02:55 UTC del día siguiente). No hay error de huso.
-  - Los 30 días (05/11 a 04/12): 11 días sin datos, solo 2 días ≥ 70 % (02 y 03/12), mediana
-    1,4 %, media 17,0 %. Detalle en `resultados/datos/pocito_cobertura_30d.csv`.
-- Entorno: WPS_GEOG en `/home/pgich/wrf-operativo/datos/WPS_GEOG`; ejecutables en
-  `/home/pgich/wrf-operativo/ejecutables/WRF_casos_24h` y `/home/pgich/Build_WRF/WPS`.
+- `git apply --check` y `git apply caso5/caso5_tulum.patch` → exit 0 (04/12, HEAD `459db8e`).
+- `python -m src.casos.run_casos --solo 5 --dry-run` → exit 0 con t0 = 01/12.
+  EcoWitt 30/11 y 01/12 descargados; GFS 30/11 12Z disponible. Resultado:
+  `obs dia=1963 ventana=988 estaciones=7`.
+- EcoWitt 02/12 y 03/12 descargados y analizados (01–04/12). Informe:
+  `resultados/analisis_0104.md`; series horarias en `resultados/datos/series_horarias/`;
+  cobertura por t0 en `resultados/datos/cobertura_t0_0102_03.csv`.
+- **Frente confirmado:** 01/12 21:35–22:15 UTC. ECOHUMUS −6,2 °C en 1 h (33,6 → 27,4 °C),
+  viento medio 16,0 km/h y ráfaga 40,3 km/h; ULLUM_EMBALSE 62,3 km/h. Sin lluvia en las
+  estaciones del valle; la lluvia del 02/12 se concentró en VALLE_FERTIL (23,9 mm).
+- `data/raw/ecowitt_historico_20261202_ventana.csv` (fusión 01/12 + 02/12) y
+  `data/raw/obs_flat_20261202.json` generados con `run_casos`:
+  **4.027 registros, 8 estaciones**. Copias en `resultados/datos/`.
+- **`OBS_DOMAIN101` de A y B generados** con `caso5/scripts/genera_obs_caso5.py`:
+  - A: 1.031 bloques (8 estaciones), ventana 01/12 12:00 a 02/12 00:00 UTC.
+  - B: 316 bloques (ECOHUMUS, INTA_POCITO, INTA_SANMARTIN).
+  - Verificación bloque por bloque: **B es subconjunto exacto de A**, sin duplicados.
+  - Conteos en `resultados/datos/obs_domain101_caso5.csv` y `.json`.
+- `scripts/analisis/compara_tulum.py` compila y se probó contra un `errores_largo.csv`
+  existente con `--dir-a`/`--dir-b`. La tabla de RMSE sale bien. La hora de caída de 5 °C
+  detecta la observada (21:00 → 22:00 UTC, −6,2 °C) y deja `None` cuando no hay `wrfout`.
+
+### Scripts del Caso 5 (creados y probados el 07/12)
+
+Todos en `caso5/scripts/` con nombres nuevos; compilan (`py_compile`/`bash -n`):
+
+| Script | Qué hace |
+|---|---|
+| `genera_obs_caso5.py` | Genera los `OBS_DOMAIN101` de A (8 estaciones) y B (3 del Tulum); verifica B ⊂ A |
+| `render_namelists_caso5.py` | Renderiza `namelist.wps` y `namelist_control/nudged.input` de A y el nudged de B |
+| `check_namelists_caso5.py` | Verifica fechas, física 4 km y, en nudged, `fdda_end=720` y `auxinput11_end_h=12` |
+| `run_wps_caso5.sh` | geogrid + ungrib + metgrid del caso, con marcadores de éxito y manifiesto |
+| `orchestrate_caso5.py` | Preflight, `real.exe`, C, A, B secuenciales, manifiestos, validación y `compara_tulum` |
+| `manifest_caso5.py` | Escribe `<arm>_manifest.json` de C, A y B (`auxinput11_end_h=12` en nudged) |
+| `verifica_protocolo_temporal_caso5.py` | T1–T9 adaptado para control/nudged A/B (ignora `&fdda`, `auxinput11_*` y `history_outname` en T4) |
+
+Pruebas realizadas (sin ejecutar WRF):
+
+- **Renderizado real** en `caso5_frente__prod4km` (A) y `caso5_frente__prod4km_tulum` (B):
+  `run_hours=36`, arranque 2026-12-01 12 UTC, fin 2026-12-03 00 UTC,
+  `num_metgrid_levels=34`, `frames_per_outfile=1`, `auxinput11_end_h=12` y
+  `fdda_end=720` en nudged. A y B solo difieren en `history_outname`.
+- **`check_namelists_caso5.py` → OK** (control, nudged A y nudged B; WPS con las fechas
+  correctas). Informe: `.../caso5_frente__prod4km/informes/namelist_check_caso5.json`.
+- **Protocolo temporal T1–T8 → OK** para A y B con los namelists y `OBS_DOMAIN101` reales;
+  T9 falla solo porque todavía no hay `wrfout` (esperado antes de correr WRF).
+- **`manifest_caso5.py`** probado sobre una estructura ficticia: control sin nudging, nudged
+  con `auxinput11_end_h=12` y hash del `OBS_DOMAIN101`.
+- **`run_wps_caso5.sh`** corta antes de tocar nada si falta el GFS: hoy falla con
+  `no existe GFS_DIR=.../gfs_data/2026-12-01_12`.
+- **`orchestrate_caso5.py --paso real`** pasa rama, binarios y procesos, y se detiene en el
+  control de disco (36,8 GB; 37 GB con `df -h`; mínimo 50 GB). Estado del bloqueo:
+  `.../informes/preflight_bloqueo_disco_20261207.json`.
+- Entorno: WPS_GEOG en `/home/pgich/wrf-operativo/datos/WPS_GEOG`; WPS en
+  `/home/pgich/Build_WRF/WPS`. `orchestrate_caso5.py` usa el mismo par binario que el Caso 4
+  (`/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/{wrf,real}.exe`), con los hashes
+  esperados `9128346…643b3` y `c7176b8…511f7b`; el preflight los exige y aborta si cambian.
 - No había procesos `wrf.exe`, `real.exe`, `geogrid.exe`, `ungrib.exe` ni `metgrid.exe`
-  activos al momento de verificar.
+  activos al verificar.
+
+## Cobertura para t0 = 02/12 (temperatura, asimilación / pronóstico)
+
+| Estación | Asimilación (145) | Pronóstico (288) |
+|---|---:|---:|
+| ECOHUMUS | 99,3 % | 100 % |
+| INTA_POCITO | 39,3 % | 61,8 % |
+| INTA_SANMARTIN | 47,6 % | 33,0 % |
+| PUNTA_NEGRA | 95,9 % | 90,6 % |
+| ULLUM_EMBALSE | 99,3 % | 100 % |
+| CARACOLES | 99,3 % | 100 % |
+| VALLE_FERTIL | 99,3 % | 100 % |
+| CUESTA_Viento | 99,3 % | 100 % |
+
+POCITO y SANMARTIN quedan por debajo del 70 %; el usuario autorizó asimilarlas. B depende
+solo de ECOHUMUS después de las 21:50 UTC (POCITO termina 21:50, SANMARTIN 21:40).
 
 ## Tamaño de un caso `prod4km` y espacio
 
@@ -48,62 +105,35 @@ Estimación del Caso 5:
 
 | Ítem | GB |
 |---|---:|
-| C + A en `caso5_tormenta__prod4km` | ~2,8 |
-| B en `caso5_tormenta__prod4km_tulum` (WPS + real + nudged; comparte C) | ~1,6 |
-| GFS 30/11 12Z + 01/12 00Z (~5,7 GB por fecha) | ~11,5 |
-| **Subtotal** | **~15,9** |
-| **Con 30 % de margen** | **~20,7** |
+| C + A en `caso5_frente__prod4km` | ~2,8 |
+| B en `caso5_frente__prod4km_tulum` (WPS + real + nudged; comparte C) | ~1,6 |
+| GFS 01/12 12Z (13 archivos) | ~6,9 |
+| **Subtotal** | **~11,3** |
+| **Con 30 % de margen** | **~14,7** |
 
-El disco tiene **37 GB libres** (491 GB totales, 429 GB usados, 93 %). Alcanza para la
-estimación con margen, pero queda por debajo del mínimo operativo pedido de **50 GB**. Faltan
-al menos **13 GB** para cumplir ese mínimo.
+El disco tiene **36,8 GB libres** (37 GB con `df -h`) al 07/12 (491 GB totales, ~92 % usados). Alcanza para la
+estimación con margen, pero queda por debajo del mínimo operativo pedido de **50 GB**.
+Faltan al menos **13,2 GB** para cumplir ese mínimo. Ya se descargaron además los ciclos
+30/11 12Z y 02/12 12Z (~13,8 GB), que no son necesarios para t0 = 02/12.
 
-## Falló / bloquea
+## Resolución de bloqueos y verificación final (16–17/12)
 
-1. **INTA_POCITO: 0 % en la ventana de asimilación** (30/11 12 UTC a 01/12 00 UTC) y 19,8 %
-   en pronóstico (57/288). Reintento de descarga sin cambios; 11 de los últimos 30 días sin
-   datos. Se aplica el diseño de respaldo: A con las 7 estaciones con datos y B con ECOHUMUS
-   e INTA_SANMARTIN; POCITO se reporta aparte y no se asimila.
-2. **Espacio libre: 37 GB**, por debajo del mínimo pedido de 50 GB. La corrida estimada con
-   margen necesita ~21 GB, así que el faltante es contra el mínimo de seguridad, no contra la
-   estimación. Hay que liberar al menos 13 GB antes de lanzar.
-3. **INTA_SANMARTIN:** 82,8 % de temp/humedad/viento en asimilación (120/145) y 62,8 % en
-   pronóstico (181/288); presión 100 % y 79,2 %. Tiene las variables, pero con huecos; se debe
-   anotar al interpretar.
+1. **Espacio libre:** al lanzar hay 492,8 GB libres (> 50 GB). Ya no bloquea.
+2. **GFS 2026-12-01 12Z:** descargado (f000–f036, 13 archivos) y usado por WPS. Ya no bloquea.
+3. **WPS:** `geo_em.d01.nc` + 13 `met_em` generados con marcadores de éxito; se crearon los
+   symlinks de `GEOGRID.TBL`/`METGRID.TBL` dentro de `wps/`, que faltaban en el primer intento.
+4. **`real.exe` / C / A / B:** completados con `exit_status=0`, `SUCCESS COMPLETE WRF` y
+   37 `wrfout` por brazo. Duraciones: 6 s, 3 h 16 m 56 s, 3 h 16 m 15 s y 3 h 15 m 01 s.
+5. **Lectura de observaciones:** en A y B el último `CALL IN4DOB` está en `XTIME=720`,
+   con 2.881 llamadas (`NSTA=71` en A; `NSTA=12` en B). Cubre toda la ventana de 12 h.
+6. **Validación y protocolo:** `validacion_A/B` y protocolo T1–T9 dan `returncode=0`;
+   `compara_tulum.py` da `returncode=0`. Resultados en `resultados/informe_final.md`.
 
-## Análisis EcoWitt 01–04/12/2026 (sin WRF)
+## Limitaciones vigentes
 
-Se descargaron los días 02/12 y 03/12 y se analizó la ventana 01/12 00 UTC a 04/12 00 UTC.
-Resultados en `resultados/analisis_0104.md`, series por estación en
-`resultados/datos/series_horarias/` y cobertura en `resultados/datos/cobertura_t0_0102_03.csv`.
-
-- **Frente:** pasó el 01/12 entre 21:35 y 22:15 UTC (18:35–19:15 local). ECOHUMUS: ráfaga
-  40,3 km/h, viento medio 16,0 km/h y caída de 33,6 a 27,4 °C en 1 h (−6,2 °C). ULLUM_EMBALSE
-  registró 62,3 km/h. La red acompaña con caídas de 3,3–4,7 °C entre 23 y 01 UTC.
-- **INTA_SANMARTIN no resuelve el frente:** pierde datos a las 18:35 UTC del 01/12 y vuelve a
-  las 11:05 UTC del 02/12; además tiene un hueco 13:10–15:30 UTC del 02/12. La caída total
-  (~34,4 a 14,6 °C) es real, pero no hay hora exacta de pasaje.
-- **POCITO:** tiene 214 registros el 02/12 y 250 el 03/12. La cobertura de asimilación sube a
-  39,3 % para t0=02/12 y 99,3 % para t0=03/12. Su hueco 21:50–08:55 UTC tapa el frente del 01/12.
-- **Cobertura de temperatura (asimilación / pronóstico):**
-  - t0=01/12: POCITO 0,0 / 19,8 %; SANMARTIN 82,8 / 63,2 %; resto ~99–100 %.
-  - t0=02/12: POCITO 39,3 / 61,8 %; SANMARTIN 47,6 / 33,0 %; resto ~96–100 %.
-  - t0=03/12: POCITO 99,3 / 99,3 %; SANMARTIN 63,4 / 80,6 %; resto 86,9–100 %.
-- **GFS:** los tres ciclos necesarios (30/11 12Z, 01/12 12Z y 02/12 12Z) están completos en AWS,
-  ~6,9 GB cada uno (13 archivos, f000–f036 cada 3 h). Detalle en
-  `resultados/datos/gfs_disponibilidad.csv`.
-
-La elección de la fecha queda pendiente del usuario. Si se elige t0=02/12 o 03/12, POCITO sí
-puede entrar en A/B; el diseño de respaldo de `01_diseno.md` aplica al caso t0=01/12.
-
-## Falta
-
-- Elegir la fecha (t0) con las tablas de frente y cobertura.
-- Ajustar el diseño A/B a la fecha elegida (POCITO entra si hay datos en asimilación).
-- Liberar al menos 13 GB para llegar al mínimo de 50 GB (medir y pedir permiso antes de mover).
-- Preparar los scripts del Caso 5 con nombres nuevos a partir de `scripts/prod4km/`.
-- Adaptar `compara_tulum.py` con `--dir-a`/`--dir-b` y la regla de horas/estaciones comunes.
-- Renderizar namelists, WPS, real y preflight.
-- Ejecutar C, A y B en forma secuencial (una sola corrida WRF a la vez).
-- Verificar en `rsl.out.*` las lecturas IN4DOB/NUDOB hasta la hora 12.
-- Validar y comparar; completar `resultados/informe_final.md`.
+- **Cobertura parcial de POCITO y SANMARTIN (autorizada).** POCITO 39,3 % en asimilación y
+  61,8 % en pronóstico; SANMARTIN 47,6 / 33,0 %. B queda sostenida solo por ECOHUMUS después
+  de las 21:50 UTC.
+- **El frente ocurre antes de t0.** El pronóstico +1 a +24 h es post-frontal; la hora de
+  caída de 5 °C se mide en la asimilación leyendo los `wrfout`.
+- Un solo evento y pocas estaciones; resultado descriptivo.

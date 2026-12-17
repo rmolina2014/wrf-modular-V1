@@ -1,0 +1,35 @@
+Diferencia maxima entre los dos controles (A y B comparten C; deberia ser ~0):
+variable
+psfc    0.0
+rh      0.0
+t2      0.0
+wspd    0.0 
+
+variable   tramo  n  estaciones  RMSE_C  RMSE_A  mejora_A_pct  RMSE_B  mejora_B_pct
+      t2  +1-24h 51           3   3.630   3.020        16.787   3.096        14.708
+      t2   +1-6h  6           1   2.069   1.841        11.041   2.023         2.240
+      t2  +7-12h 11           3   1.939   1.381        28.748   1.663        14.231
+      t2 +13-24h 34           3   4.218   3.531        16.282   3.572        15.311
+      rh  +1-24h 51           3  14.397  13.793         4.196  13.901         3.448
+      rh   +1-6h  6           1  13.513  21.026       -55.592  20.669       -52.950
+      rh  +7-12h 11           3  11.486   9.534        16.998   9.665        15.852
+      rh +13-24h 34           3  15.363  13.340        13.166  13.573        11.647
+    wspd  +1-24h 51           3   4.015   3.558        11.374   3.712         7.550
+    wspd   +1-6h  6           1   5.422   3.961        26.947   3.956        27.051
+    wspd  +7-12h 11           3   5.298   4.655        12.149   5.068         4.342
+    wspd +13-24h 34           3   3.148   3.036         3.573   3.098         1.599
+    psfc  +1-24h 53           3  11.312  11.195         1.040  11.211         0.893
+    psfc   +1-6h  6           1   2.938   2.304        21.600   2.000        31.928
+    psfc  +7-12h 12           3  10.941  10.786         1.415  10.770         1.562
+    psfc +13-24h 35           3  12.299  12.205         0.759  12.243         0.457
+
+Guardado: /home/pgich/wrf-modular-V1/outputs/analisis/caso5_tulum.csv
+
+Hora de caida de 5 C en ECOHUMUS (T2, UTC)
+  obs: /home/pgich/wrf-modular-V1/data/raw/obs_flat_20261202.json
+   fuente      hora_inicio       hora_caida  caida_C     periodo
+Observado 2026-12-01 21:00 2026-12-01 22:00    -6.20 asimilacion
+Control C 2026-12-01 22:00 2026-12-01 23:00    -5.70 asimilacion
+A (todas) 2026-12-01 19:00 2026-12-01 20:00   -11.44 asimilacion
+B (Tulum) 2026-12-01 19:00 2026-12-01 20:00    -9.14 asimilacion
+Guardado: /home/pgich/wrf-modular-V1/outputs/analisis/caso5_tulum_caida_5c.csv
