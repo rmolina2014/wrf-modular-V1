@@ -30,10 +30,17 @@ nudged B; pasaron validación +1 a +24 h, protocolo temporal y `compara_tulum.py
 | `datos/resumen_estaciones_0104.csv` | Resumen y métricas del frente por estación |
 | `A/input/OBS_DOMAIN101` | Observaciones asimiladas por A (1.031 bloques, 8 estaciones) |
 | `B/input/OBS_DOMAIN101` | Observaciones asimiladas por B (316 bloques, 3 estaciones; B ⊂ A) |
+| `A/`, `B/` | Evidencia de cada corrida: errores, namelists, preflight y manifiestos detallados |
+| `manifiesto.json` | Ruta, tamaño y sha256 de los 111 `wrfout`, CSV EcoWitt, `obs_flat` y `OBS_DOMAIN101` |
 | `analisis_0104.md` | Informe de series, frente, cobertura y GFS |
-| `logs/` | Logs del dry-run y de la verificación de POCITO |
+| `logs/` | Logs del dry-run y de la verificación de POCITO (claves de EcoWitt enmascaradas) |
 | `comparacion/comparacion_caso5.txt` | RMSE C/A/B, mejoras y hora de caída de 5 °C |
-| `informe_final.md` | Informe final del caso ejecutado |
+| `comparacion/serie_t2_ecohumus_caso5.csv` | Serie hora a hora de T2 en ECOHUMUS (punto de grilla más cercano) |
+| `comparacion/caida_5c_ecohumus_caso5.json` | Caída de 5 °C (5 min y horaria), IN4DOB y estaciones por hora |
+| `comparacion/in4dob_por_hora_caso5.csv` | Llamadas `IN4DOB` y `NSTA` por hora en A y B |
+| `comparacion/obs_por_estacion_hora_caso5.csv` | Bloques de 5 min por estación y hora en A y B |
+| `comparacion/mapa_diff_20261201_{19,20,21,22,23}Z.png` | Mapas A−C y B−C de T2 y viento a 10 m |
+| `informe_final.md` | Informe final del caso ejecutado, con la revisión de la caída de 5 °C |
 
 Los `wrfout` no se copian; quedan en:
 

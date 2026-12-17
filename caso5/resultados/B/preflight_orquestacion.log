@@ -1,0 +1,27 @@
+2026-12-16T15:02:17 preflight: rama y binarios
+2026-12-16T15:02:17 preflight: disco libre 492.8 GB (df -h; minimo 50)
+2026-12-16T15:02:17 preflight: namelists
+2026-12-16T15:02:17 run: /home/pgich/anaconda3/bin/python3 /home/pgich/wrf-modular-V1/caso5/scripts/check_namelists_caso5.py
+2026-12-16T15:02:17 preflight: WPS
+2026-12-16T15:02:17 preflight: OBS A/B
+2026-12-16T15:02:17 OBS_DOMAIN101 copiados a A/input y B/input
+2026-12-16T15:02:17 run: /home/pgich/anaconda3/bin/python3 -I /home/pgich/wrf-modular-V1/outputs/prueba_costo_1km/medir.py real real.log 21600 -- ./real.exe
+{"etiqueta": "real", "comando": "./real.exe", "cwd": "/home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/real", "inicio": "2026-12-16 15:02:17", "fin": "2026-12-16 15:02:24", "elapsed_wall_s": 6.01, "user_s": 5.14, "system_s": 0.41, "maximum_resident_set_size_kbytes": 914520, "exit_status": 0, "terminado_por_senal": null, "cortado_por": null}
+2026-12-16T15:02:25 real.exe OK; wrfinput/wrfbdy copiados a C, A y B
+2026-12-16T15:02:25 control: lanzado en /home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control
+2026-12-16T18:19:28 control: time file: {'etiqueta': 'control', 'comando': './wrf.exe', 'cwd': '/home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control', 'inicio': '2026-12-16 15:02:25', 'fin': '2026-12-16 18:19:00', 'elapsed_wall_s': 11795.69, 'user_s': 11456.18, 'system_s': 337.09, 'maximum_resident_set_size_kbytes': 1389772, 'exit_status': 0, 'terminado_por_senal': None, 'cortado_por': None}
+2026-12-16T18:19:28 control: OK (37 wrfout)
+2026-12-16T18:19:28 nudged: lanzado en /home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged
+2026-12-16T21:36:01 nudged: time file: {'etiqueta': 'nudged', 'comando': './wrf.exe', 'cwd': '/home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged', 'inicio': '2026-12-16 18:19:28', 'fin': '2026-12-16 21:35:43', 'elapsed_wall_s': 11774.67, 'user_s': 11454.69, 'system_s': 317.27, 'maximum_resident_set_size_kbytes': 1434848, 'exit_status': 0, 'terminado_por_senal': None, 'cortado_por': None}
+2026-12-16T21:36:01 nudged: OK (37 wrfout)
+2026-12-16T21:36:01 nudged: lanzado en /home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged
+2026-12-17T00:51:35 nudged: time file: {'etiqueta': 'nudged', 'comando': './wrf.exe', 'cwd': '/home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged', 'inicio': '2026-12-16 21:36:01', 'fin': '2026-12-17 00:51:02', 'elapsed_wall_s': 11700.56, 'user_s': 11384.43, 'system_s': 314.21, 'maximum_resident_set_size_kbytes': 1434936, 'exit_status': 0, 'terminado_por_senal': None, 'cortado_por': None}
+2026-12-17T00:51:35 nudged: OK (37 wrfout)
+2026-12-17T00:51:35 run: /home/pgich/anaconda3/bin/python3 /home/pgich/wrf-modular-V1/caso5/scripts/manifest_caso5.py --case-dir /home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km --arms control,nudged --obs-file /home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/input/OBS_DOMAIN101
+2026-12-17T00:51:35 run: /home/pgich/anaconda3/bin/python3 /home/pgich/wrf-modular-V1/caso5/scripts/manifest_caso5.py --case-dir /home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum --caso caso5_frente__prod4km_tulum --arms nudged --obs-file /home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/input/OBS_DOMAIN101
+2026-12-17T00:52:12 validacion A: returncode=0
+2026-12-17T00:52:50 validacion B: returncode=0
+2026-12-17T00:52:50 protocolo A: returncode=0
+2026-12-17T00:52:50 protocolo B: returncode=0
+2026-12-17T00:52:55 compara_tulum: returncode=0
+2026-12-17T00:52:55 fin: completado

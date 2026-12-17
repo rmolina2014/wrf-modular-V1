@@ -1,0 +1,40 @@
+{
+  "caso": "caso5_frente__prod4km",
+  "brazo": "nudged",
+  "directorio": "/home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km",
+  "creado": "2026-12-16T21:36:01",
+  "comando_wrf": "./wrf.exe",
+  "procesos_mpi": 1,
+  "omp_num_threads": 1,
+  "tiles": "1x1",
+  "binario": "/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/wrf.exe",
+  "binario_sha256": "91283460023d25d751ad7c6fc479624e126be0cc3308b23a284b2298084643b3",
+  "wrfout_first": "wrfout_d01_2026-12-01_12:00:00",
+  "wrfout_last": "wrfout_d01_2026-12-03_00:00:00",
+  "wrfout_count": 37,
+  "elapsed_wall_s": 11774.67,
+  "user_s": 11454.69,
+  "system_s": 317.27,
+  "maximum_resident_set_size_kbytes": 1434848,
+  "exit_status": 0,
+  "terminado_por_senal": null,
+  "cortado_por": null,
+  "monitor": {
+    "resultado": "completado",
+    "pasos_registrados": 8640,
+    "pasos_esperados": 8640,
+    "media_s_por_paso": 1.3401,
+    "primer_paso_s": 5.68667,
+    "proyeccion_h": 3.216,
+    "peak_rss_kbytes": 1434848,
+    "peak_threads": 1,
+    "elapsed_wall_s": 11781.4
+  },
+  "xtime": {
+    "ultima_linea": "****** CALL IN4DOB AT KTAU =  2880 AND XTIME =     720.00:  NSTA =      71 ******",
+    "ultimo_xtime_call_in4dob": 720.0,
+    "llamadas": 2881
+  },
+  "obs_files": "/home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/OBS_DOMAIN101",
+  "obs_files_sha256": "12b3329e35507642b8b198fa9dabca53fe917883d4af6a6dae88213af3881202"
+}

@@ -1,0 +1,36 @@
+{
+  "dir_a": "/home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km",
+  "dir_b": "/home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum",
+  "arms": {
+    "control (C)": {
+      "arm": "control (C)",
+      "archivo": "/home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/namelist_control.input",
+      "ok": true,
+      "mismatches": {}
+    },
+    "nudged A (todas)": {
+      "arm": "nudged A (todas)",
+      "archivo": "/home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/namelist_nudged.input",
+      "ok": true,
+      "mismatches": {}
+    },
+    "nudged B (Tulum)": {
+      "arm": "nudged B (Tulum)",
+      "archivo": "/home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/namelist_nudged.input",
+      "ok": true,
+      "mismatches": {}
+    }
+  },
+  "wps": {
+    "dir_a": {
+      "start_date": "2026-12-01_12:00:00",
+      "end_date": "2026-12-03_00:00:00"
+    },
+    "ok": true,
+    "dir_b": {
+      "start_date": "2026-12-01_12:00:00",
+      "end_date": "2026-12-03_00:00:00"
+    }
+  },
+  "ok": true
+}

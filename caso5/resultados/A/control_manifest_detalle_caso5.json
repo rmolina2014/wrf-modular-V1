@@ -1,0 +1,33 @@
+{
+  "caso": "caso5_frente__prod4km",
+  "brazo": "control",
+  "directorio": "/home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km",
+  "creado": "2026-12-16T18:19:28",
+  "comando_wrf": "./wrf.exe",
+  "procesos_mpi": 1,
+  "omp_num_threads": 1,
+  "tiles": "1x1",
+  "binario": "/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/wrf.exe",
+  "binario_sha256": "91283460023d25d751ad7c6fc479624e126be0cc3308b23a284b2298084643b3",
+  "wrfout_first": "wrfout_d01_2026-12-01_12:00:00",
+  "wrfout_last": "wrfout_d01_2026-12-03_00:00:00",
+  "wrfout_count": 37,
+  "elapsed_wall_s": 11795.69,
+  "user_s": 11456.18,
+  "system_s": 337.09,
+  "maximum_resident_set_size_kbytes": 1389772,
+  "exit_status": 0,
+  "terminado_por_senal": null,
+  "cortado_por": null,
+  "monitor": {
+    "resultado": "completado",
+    "pasos_registrados": 8640,
+    "pasos_esperados": 8640,
+    "media_s_por_paso": 1.3422,
+    "primer_paso_s": 5.699,
+    "proyeccion_h": 3.221,
+    "peak_rss_kbytes": 1389772,
+    "peak_threads": 1,
+    "elapsed_wall_s": 11801.2
+  }
+}

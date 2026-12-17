@@ -1,0 +1,97 @@
+{
+  "caso": "caso5_frente__prod4km",
+  "inicio": "2026-12-16T15:02:17",
+  "paso": "todo",
+  "disco_libre_gb": 492.8,
+  "obs": {
+    "A": {
+      "archivo": "/home/pgich/wrf-modular-V1/caso5/resultados/A/input/OBS_DOMAIN101",
+      "bloques": 1031,
+      "sha256": "12b3329e35507642b8b198fa9dabca53fe917883d4af6a6dae88213af3881202"
+    },
+    "B": {
+      "archivo": "/home/pgich/wrf-modular-V1/caso5/resultados/B/input/OBS_DOMAIN101",
+      "bloques": 316,
+      "sha256": "ec9e7e9e5f26ca8916b7f9c8bff224f16d09e1d9bb8f741653d0218c78e5c0f7"
+    },
+    "B_subconjunto_exacto_de_A": true
+  },
+  "real": {
+    "caso": "caso5_frente__prod4km",
+    "stage": "real",
+    "status": "OK",
+    "t0": "2026-12-02_00:00:00",
+    "start": "2026-12-01_12:00:00",
+    "end": "2026-12-03_00:00:00",
+    "run_hours": 36,
+    "command": "./real.exe",
+    "success_marker": "SUCCESS COMPLETE REAL_EM INIT",
+    "binario": "/home/pgich/Build_WRF/WRF_DEBUG_PHASE4_ETAPA3/main/real.exe",
+    "binario_sha256": "c7176b8843c052438a8fe1a0db64b5bfb43099320c716576bf4ed6f303511f7b",
+    "wrfinput_d01": {
+      "sha256": "3cd8dc727161500f90f51ffa3887945077e420b046f0ec8a183e778fa2bd10ba",
+      "bytes": 29564095
+    },
+    "wrfbdy_d01": {
+      "sha256": "6f2dc4f8e7d54702d52cfc7c3ab7b274e19688f774525a8a62b389a52d4f0a9c",
+      "bytes": 43748226
+    },
+    "elapsed_wall_s": 6.01,
+    "maximum_resident_set_size_kbytes": 914520,
+    "met_em_count": 13
+  },
+  "brazos": {
+    "caso5_frente__prod4km/control": {
+      "ok": true,
+      "wrfout_count": 37,
+      "elapsed_wall_s": 11795.69,
+      "xtime": null
+    },
+    "caso5_frente__prod4km/nudged": {
+      "ok": true,
+      "wrfout_count": 37,
+      "elapsed_wall_s": 11774.67,
+      "xtime": {
+        "ultima_linea": "****** CALL IN4DOB AT KTAU =  2880 AND XTIME =     720.00:  NSTA =      71 ******",
+        "ultimo_xtime_call_in4dob": 720.0,
+        "llamadas": 2881
+      }
+    },
+    "caso5_frente__prod4km_tulum/nudged": {
+      "ok": true,
+      "wrfout_count": 37,
+      "elapsed_wall_s": 11700.56,
+      "xtime": {
+        "ultima_linea": "****** CALL IN4DOB AT KTAU =  2880 AND XTIME =     720.00:  NSTA =      12 ******",
+        "ultimo_xtime_call_in4dob": 720.0,
+        "llamadas": 2881
+      }
+    }
+  },
+  "validacion": {
+    "A": {
+      "returncode": 0,
+      "stdout": "/home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/informes/validacion_A_stdout.log"
+    },
+    "B": {
+      "returncode": 0,
+      "stdout": "/home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/informes/validacion_B_stdout.log"
+    }
+  },
+  "protocolo_temporal": {
+    "A": {
+      "returncode": 0,
+      "stdout": "/home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/informes/protocolo_temporal_A_caso5.txt"
+    },
+    "B": {
+      "returncode": 0,
+      "stdout": "/home/pgich/wrf-modular-V1/outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/informes/protocolo_temporal_B_caso5.txt"
+    }
+  },
+  "comparacion": {
+    "returncode": 0,
+    "stdout": "/home/pgich/wrf-modular-V1/caso5/resultados/comparacion/comparacion_caso5.txt"
+  },
+  "resultado": "completado",
+  "fin": "2026-12-17T00:52:55"
+}

@@ -1,0 +1,721 @@
+{
+  "generado": "2026-12-17T10:21:09",
+  "caso": "caso5_frente",
+  "rama": "prod4km",
+  "commit_resultados": "4d96d5249d6e316af8d07df5114b66e91e921723",
+  "nota": "Los wrfout no se copian al repo; aqui quedan ruta, tamano y sha256 de los 111 archivos.",
+  "wrfout": {
+    "C": [
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-01_12:00:00",
+        "tamano_bytes": 27630703,
+        "sha256": "bc8fbad64bac0f1cca18a87cc35fcb6e5a82c4e7de6a053b8b354453d6787f28"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-01_13:00:00",
+        "tamano_bytes": 32189200,
+        "sha256": "2692c3b7f79f8b55d82bae8c296aa33b365d55363c5ebe0e1612da983144abbc"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-01_14:00:00",
+        "tamano_bytes": 32564575,
+        "sha256": "77cab72baeabf816855c53eca545246d0aecb6e365afea34d90a80a529e8573d"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-01_15:00:00",
+        "tamano_bytes": 32872700,
+        "sha256": "0cbf645bc252529937dfc0d57d5d46ad85d66f4ebbab6feada429feaffeeb230"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-01_16:00:00",
+        "tamano_bytes": 33409561,
+        "sha256": "bc8efd16af604e9c30691b3e285dcbb37d5cd676e9dc81afab833317be834a69"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-01_17:00:00",
+        "tamano_bytes": 34059004,
+        "sha256": "11b4ac3dee7e787b80b3444adf63e867a9766a99114fafe43555c955f63296ca"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-01_18:00:00",
+        "tamano_bytes": 34942425,
+        "sha256": "5ba4a8ed6faffdc2dd8f738941fb3dc10c6c7bb81de91ef87fa6a5febdc8511e"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-01_19:00:00",
+        "tamano_bytes": 35488273,
+        "sha256": "a8452f4bcf52c12ad485edc97894a6aaec0da1be6fd12960b7ae2917515d9f8a"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-01_20:00:00",
+        "tamano_bytes": 35551666,
+        "sha256": "a89ebfe9dbdb76625af72d5ae1006e432e45acda2a9b303fcca8fee15f59ed68"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-01_21:00:00",
+        "tamano_bytes": 35563492,
+        "sha256": "cdd2128bda6840a4b2e60f9b0308cb245c867368b2f5d59b59ce0e70986291c8"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-01_22:00:00",
+        "tamano_bytes": 35158421,
+        "sha256": "6046e725a39f7ef6a756aed34ce931b60948d5424f8ee6cbb8df46afe481b7ec"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-01_23:00:00",
+        "tamano_bytes": 34668629,
+        "sha256": "093fa10b8e46d46efac5cc3f700e8092d4ae0f7cec3b64b91ef8aaafbe662b6f"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_00:00:00",
+        "tamano_bytes": 34247596,
+        "sha256": "4b180999469b5305d8f58d7e2ab6653a716c0f3326f6097c9416609845a836c8"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_01:00:00",
+        "tamano_bytes": 34104035,
+        "sha256": "7187b05fb0906566a83a2a08f3091149d9c3b783e8cdd1d0b12c4f6ff477ddb4"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_02:00:00",
+        "tamano_bytes": 34350385,
+        "sha256": "452a1f6818ef030dde61f4bf86f90df7acefa36d4baf90cd95d682670df3e2cb"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_03:00:00",
+        "tamano_bytes": 34578974,
+        "sha256": "6c282cf7ef07d707b711be04ab4907c87685084770aa8135d6e79083188eff65"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_04:00:00",
+        "tamano_bytes": 34714091,
+        "sha256": "df0f9aba94b95515fd79f919a006f420e05d1ae4850382c7a41766da87e5b54b"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_05:00:00",
+        "tamano_bytes": 34754718,
+        "sha256": "342c3205c5f459fae85b27510dde35e74e90361bac080462dbefe877d45f4877"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_06:00:00",
+        "tamano_bytes": 34711032,
+        "sha256": "484e20d376c9ab895a6bed9a514369615df4559a8c5c1f3ae143550b30f3c9f6"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_07:00:00",
+        "tamano_bytes": 34701330,
+        "sha256": "e66022bc8c2bbed941263402156c1f11ea842fc97744fd83375c162cb254f3d3"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_08:00:00",
+        "tamano_bytes": 34695366,
+        "sha256": "365ce5ba6fa658f01f25e3cecab2e783a1020afeb95fdb010f067f6962ca1eb6"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_09:00:00",
+        "tamano_bytes": 34744271,
+        "sha256": "af8bd5bad6458cc7a7808ef06fbdf6a16a94c888c30d07d5d1ff6ec67230fa0c"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_10:00:00",
+        "tamano_bytes": 34757989,
+        "sha256": "3d4a62649a885bd5fdbeb297a6b2695cb8f4aef6b7f321b6ce01389db30507e5"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_11:00:00",
+        "tamano_bytes": 34641508,
+        "sha256": "2a1931aa682da54f0d2d047074d52c2bceabd36eaa4fbd80fe2162f29e3526ea"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_12:00:00",
+        "tamano_bytes": 34485308,
+        "sha256": "34f84c883ae51d733bd0d020ff220b9a0621c2dde33603edaf248719b384536c"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_13:00:00",
+        "tamano_bytes": 34286745,
+        "sha256": "8579b98692b30dfc0a5c9211b16cccfb244ccc5d246f0a0121f7035b854f22f2"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_14:00:00",
+        "tamano_bytes": 34046917,
+        "sha256": "7ef4af3e62ac0da8a7a9e3bc3f31e9c9aaba202625cd0e8799e559dfcf60440c"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_15:00:00",
+        "tamano_bytes": 33866855,
+        "sha256": "081459b7f080c5b28a86794450b072ff4b6c332afaa8ec070fc39fc5c7842f96"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_16:00:00",
+        "tamano_bytes": 33901921,
+        "sha256": "641ed4950d382391deeb66ae2c01e25e6e66b8fccb37eb9a5c54e59790a2dc4d"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_17:00:00",
+        "tamano_bytes": 34042472,
+        "sha256": "90b2c5cf9d4dccf9975ce5506e77f44de73f59f20caf78d2202639acaf66951c"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_18:00:00",
+        "tamano_bytes": 34187189,
+        "sha256": "4075e6714cf304fa2d48a3017cfb36625d1c8c8cfc1bbd55b1f6874ca5b82ec7"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_19:00:00",
+        "tamano_bytes": 34342405,
+        "sha256": "859c2ac0bdd8c6d27c93bc9a71c13a8170e0d4b4c4e44a966971da1588371555"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_20:00:00",
+        "tamano_bytes": 34269541,
+        "sha256": "1f5c5cad1b3347e7f427f7e905fac3c454462617530da4df4406ed8c990bdfb2"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_21:00:00",
+        "tamano_bytes": 34133865,
+        "sha256": "750998fdedc5b707309faa93dcabe738dc63c7634fed56aedce8990be48a226b"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_22:00:00",
+        "tamano_bytes": 33934926,
+        "sha256": "dae7f78e2d956829ab3a0f21573310f25b746bd2935e5304fed58499258d25eb"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-02_23:00:00",
+        "tamano_bytes": 33629554,
+        "sha256": "25c93b6f82f6c84a56281040765375cb21728f3cee208f2ba050ede9c9156d72"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/control/wrfout_d01_2026-12-03_00:00:00",
+        "tamano_bytes": 33095745,
+        "sha256": "1d10ade3cdd6948dede8679b67b287711e26321fce8ca2248412f6a284098366"
+      }
+    ],
+    "A": [
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-01_12:00:00",
+        "tamano_bytes": 27631215,
+        "sha256": "83db9bf772478ef4eca14e70bf547d254095fc39d8626634280201d9fa6fef51"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-01_13:00:00",
+        "tamano_bytes": 32193807,
+        "sha256": "da9e115b51e2ff13f74d95d73ac062f4ce26575141f33ff86ebf22701ffb0a9f"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-01_14:00:00",
+        "tamano_bytes": 32578743,
+        "sha256": "63f2a4ab1f191d1d045dac79708502f980703f10cef2c5b9980e68c47712fe12"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-01_15:00:00",
+        "tamano_bytes": 32904859,
+        "sha256": "f8722881e4f45899b63ac51b7f9d9c9529a061777d2e2231832385968e73a513"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-01_16:00:00",
+        "tamano_bytes": 33540443,
+        "sha256": "9a74fa6edeebaef4dc3966c96407f1b4f155ff3b473d888b46bdec0dca949635"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-01_17:00:00",
+        "tamano_bytes": 34298974,
+        "sha256": "6a16a3f8dc23914b63fb4645988e4e11c699d6e5e62390b0888ca802e6d16127"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-01_18:00:00",
+        "tamano_bytes": 35217871,
+        "sha256": "883b3c50836d97f718fe44a45681740c0c3875e1fae81fb9f9790441526f9e68"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-01_19:00:00",
+        "tamano_bytes": 35786767,
+        "sha256": "518a2b4289afb594022fbd45a125b1d1eece668bcb16b34d7bd193ffceb9e82a"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-01_20:00:00",
+        "tamano_bytes": 35752229,
+        "sha256": "f33b4b3dddf6a77c2c283c90246af888599d416b5aca96402a657527af2fb703"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-01_21:00:00",
+        "tamano_bytes": 35759683,
+        "sha256": "59919c39be036eef3e24a22616b44484c7e77c09210c960090fa179d8a5a989e"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-01_22:00:00",
+        "tamano_bytes": 35534404,
+        "sha256": "131863d3f8ab9c11c479bab17f07aae858477cfe0fc73475f286ef139ecab9ef"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-01_23:00:00",
+        "tamano_bytes": 35014822,
+        "sha256": "f64b0c8fa03db9361e79ed72d2f8257ade86a594423e9a07cabe37899cf28bf8"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_00:00:00",
+        "tamano_bytes": 34465493,
+        "sha256": "f53e31a4ca280cb9ef35ab27bcc7e65470fe055c1aa543c64c2874823dc213be"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_01:00:00",
+        "tamano_bytes": 34438846,
+        "sha256": "ab66d2c85de6d9797bd0739e8c7bc243c03fd681f0964819fec8f04158dba989"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_02:00:00",
+        "tamano_bytes": 34591847,
+        "sha256": "36d570b0d5d2ee1757e81c11a811b6dbfeb666d6921d909f3edaa5ef5b574d3e"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_03:00:00",
+        "tamano_bytes": 34667232,
+        "sha256": "2e5bac4ccf81223ce62db2da68ebcfeb6e5bb483160446d193bbf49d9bce4200"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_04:00:00",
+        "tamano_bytes": 34731687,
+        "sha256": "fa1ad11bedfb14e610f259b804a5ca6de5b5fe04b1faf5d2fbd8ff3f23bfee2a"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_05:00:00",
+        "tamano_bytes": 34852127,
+        "sha256": "8e99900018331142d3e3924412121ec48b6a403658bb6d7bafc21d21c4556876"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_06:00:00",
+        "tamano_bytes": 34916102,
+        "sha256": "cf7466e550255b9d13c5320f2271401b45606a4b7c0931da30d1a54b23e4e41f"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_07:00:00",
+        "tamano_bytes": 34845889,
+        "sha256": "4a1d2f1c84f92f238b979993aa96c41305001f906966d79c4d3dc27cc3e6f777"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_08:00:00",
+        "tamano_bytes": 34794162,
+        "sha256": "946eca72fc096195c300dfae43f955db73889f9361ff91395580b5e6bdf939e0"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_09:00:00",
+        "tamano_bytes": 34736767,
+        "sha256": "e207f290b25c52243344434a8a0907f159f4dc7d476b194567436d0808cd055c"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_10:00:00",
+        "tamano_bytes": 34684076,
+        "sha256": "78f53d9f0f2cb1d4d5ea589f25f1ce8831641704ed8cd4a825187306651292a3"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_11:00:00",
+        "tamano_bytes": 34498219,
+        "sha256": "08e39578d44aa66444c3033c3459634e407f2c2dc51a48980ddf98f7c504ce2a"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_12:00:00",
+        "tamano_bytes": 34437747,
+        "sha256": "c1b060f427c2a9ea288e8c15f1f5dfce85bca888e5f94472bcd93bc0566d3608"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_13:00:00",
+        "tamano_bytes": 34294113,
+        "sha256": "2cf9e99dc164d1578e84d663eebaa796bdea575f8a34b6a039fdba4f66da5c25"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_14:00:00",
+        "tamano_bytes": 34059154,
+        "sha256": "c4a9b00ac791959c74ff718b7f18e733f624154df7fbd27cb7433cce91b59ac7"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_15:00:00",
+        "tamano_bytes": 33867732,
+        "sha256": "7b82b3809e66aedbdd7729ad10591d76760480e81fca5630427f74438a39862e"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_16:00:00",
+        "tamano_bytes": 33858780,
+        "sha256": "f6157bb62a778ed13a3110e05a053d9a64b51807c2cf1c085a26458e6e839b47"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_17:00:00",
+        "tamano_bytes": 34003891,
+        "sha256": "8ae078160862ed7b1f29fbdb862fc9b9afa75ba6838ee433ca05e85b66f706de"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_18:00:00",
+        "tamano_bytes": 34186095,
+        "sha256": "6d54a0b22073405107a79a02f9eadf211a6e7c83c63a38a50a75dabe72876680"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_19:00:00",
+        "tamano_bytes": 34367543,
+        "sha256": "32ea11b432b159babd09f34bf0fd80b96decca0fe3978e781a0f50ca726be1f6"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_20:00:00",
+        "tamano_bytes": 34300295,
+        "sha256": "e03e3bdf8763fa58f9c2523a863de22a45403730b14c5fe6ec6c6d2ae385c132"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_21:00:00",
+        "tamano_bytes": 34169009,
+        "sha256": "5d9a5164bd1b9547500310494c49ed733ec057916717caa86eaa86d275010766"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_22:00:00",
+        "tamano_bytes": 33981163,
+        "sha256": "1ccce2f8520b0630dfee6de300ae12fcddadc7e8c8df4769ce3d729269aff5ea"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-02_23:00:00",
+        "tamano_bytes": 33651351,
+        "sha256": "ed177bdb1cbbe26298c1d93cf3188e3113d9a6cc5676a1bee695ccf6fe7eab09"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/nudged/wrfout_d01_2026-12-03_00:00:00",
+        "tamano_bytes": 33139472,
+        "sha256": "c8dfaec2379d54bfeb2f088d8dc5bb5a45ee4d1c686320009c2d989413e238dc"
+      }
+    ],
+    "B": [
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-01_12:00:00",
+        "tamano_bytes": 27631215,
+        "sha256": "83db9bf772478ef4eca14e70bf547d254095fc39d8626634280201d9fa6fef51"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-01_13:00:00",
+        "tamano_bytes": 32191105,
+        "sha256": "268e65de84f9bdc2e7e76ffd6e1b9b781e1fe7a888ee3a267fe062ff6c33d4ab"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-01_14:00:00",
+        "tamano_bytes": 32571397,
+        "sha256": "dd0f0c2aa7b2fcdaa34abda393ffb3b5da6934fb013b36b473ec605662bc44f7"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-01_15:00:00",
+        "tamano_bytes": 32892021,
+        "sha256": "718dbb6fa2fce5e4d658f5792207c6a36b234fd63c84759eb22688cee8fbca46"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-01_16:00:00",
+        "tamano_bytes": 33456778,
+        "sha256": "be73c8ac8a12c4dc829bca1122c05e8f4fdc9acee471e513ca088568b6465aff"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-01_17:00:00",
+        "tamano_bytes": 34126208,
+        "sha256": "0660cff9f9f2189e6c9897bc4688b71251f8d1c9258f8d95d3b616d4b5f3dd82"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-01_18:00:00",
+        "tamano_bytes": 35039649,
+        "sha256": "7ce630665bd260f7ca37fa3724161f7fea4ed6bac3b1c85aa257d1313e52482f"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-01_19:00:00",
+        "tamano_bytes": 35642265,
+        "sha256": "9563ac3c51cdf633770eaa8a819b41e12c191ab7a290e8ce070175303489010b"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-01_20:00:00",
+        "tamano_bytes": 35657207,
+        "sha256": "504602a844ba46170ba4d864a6b0de7757ac51489e4979147e36d2126387d2a0"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-01_21:00:00",
+        "tamano_bytes": 35570178,
+        "sha256": "32fb0abe683badc5bc789a6390b76498cec4e1ea4588ab8b1c25fca0e8165966"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-01_22:00:00",
+        "tamano_bytes": 35146591,
+        "sha256": "448da1348e32b808eae195b1abf92874c5c9b83be662aef2febd599a8a555766"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-01_23:00:00",
+        "tamano_bytes": 34563859,
+        "sha256": "f3561f7abdd853ac4ff09504b6670b0dd72adfbf12f3cbc26da58a617ff08279"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_00:00:00",
+        "tamano_bytes": 34199265,
+        "sha256": "633c4e6756fe39c7ae8f73ee6c96dfcb26bc3c83c7dec4c402134ebf9c6f4796"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_01:00:00",
+        "tamano_bytes": 34534682,
+        "sha256": "40f4bd71c2bdf724b3388dc4c08929fc89d6667cfa69edd0777a992bab6c65e8"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_02:00:00",
+        "tamano_bytes": 34770484,
+        "sha256": "d7887b412e51123fa90a8eb120aa1ad22ad78625d17fb688ae95b2514d49f8dc"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_03:00:00",
+        "tamano_bytes": 34721278,
+        "sha256": "1ce7f989069b06497ade86b129ab47243875641feebff9255a8dd2250f5c5971"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_04:00:00",
+        "tamano_bytes": 34821209,
+        "sha256": "42c183ef15bc69f85dcac0cd57d5f89b29b165d203e12885285e83ac5da29ebd"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_05:00:00",
+        "tamano_bytes": 34856329,
+        "sha256": "ec057be66ce0ba4bebfa77c4432a23a6678d6bab1aa6191b13c172da0f9c7fce"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_06:00:00",
+        "tamano_bytes": 34879966,
+        "sha256": "16bea5ee40b7e8f23a2a2e780c3921efe626cc09ff370f4d8b00fd46d7be2790"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_07:00:00",
+        "tamano_bytes": 34792856,
+        "sha256": "0f9900f1d2f07bf6d630c1b98ac4e9aa28e2062f6a5479157a05996865757028"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_08:00:00",
+        "tamano_bytes": 34717012,
+        "sha256": "f18db60e8db43fe90479d34f3b4e3fb6e89ba9424fd85a76e6ee9f8d5e1b1099"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_09:00:00",
+        "tamano_bytes": 34692539,
+        "sha256": "5523a15119da526b960c840fb70411871a4a1427c49ed10a9a18da9112eb2382"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_10:00:00",
+        "tamano_bytes": 34691800,
+        "sha256": "618cad5eef9e27d196e2ae9ad0ce7d9c8afe8d8bf11fdd793999d663e96cd945"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_11:00:00",
+        "tamano_bytes": 34606584,
+        "sha256": "ed3345d3095aa4a57777dd9589c96b7f029ef9f634742d76cf58dfdb6daec4bb"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_12:00:00",
+        "tamano_bytes": 34493933,
+        "sha256": "8647568a5a02624b308ac3c74bfcc7f8a1f943201f2dfab6b1e132b3863a7ea7"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_13:00:00",
+        "tamano_bytes": 34291335,
+        "sha256": "02042ac402c602a84fae45a26947442580fe1d130decc0aee4c3769173731424"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_14:00:00",
+        "tamano_bytes": 34062210,
+        "sha256": "553a50a80a77a76f308e520a2608384c81c1c12519647de73cb5ce3f5ebea7e5"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_15:00:00",
+        "tamano_bytes": 33850373,
+        "sha256": "594d25ab773b07162dc07ce6138034fa1d1ff56415223cd8d738fb31a8d56ff9"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_16:00:00",
+        "tamano_bytes": 33859090,
+        "sha256": "c1f316ea542ea93fb236d6c4e6330188b55b14c4cff0c58bfe67e6aa53d8ef32"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_17:00:00",
+        "tamano_bytes": 34020730,
+        "sha256": "e736a9383e96fabf026c0c812bc1705f351d6f4bb8bc45afb6e4fa6958b9f03b"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_18:00:00",
+        "tamano_bytes": 34158082,
+        "sha256": "bd6a30e88e1d92690306c6e7c0cd9abb56ca01417a34d46be031b44916628212"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_19:00:00",
+        "tamano_bytes": 34349313,
+        "sha256": "af49076c62926899697db1fc0a1a27d523084b9cd7968b6380f42557da87e5d4"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_20:00:00",
+        "tamano_bytes": 34298762,
+        "sha256": "58ead41497346af4bffe6f352a63e826871d3f3481419d3076ce051337fa1530"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_21:00:00",
+        "tamano_bytes": 34144516,
+        "sha256": "c94708affd13d27d5c60b1737a8213d64bc2e6b755e8c6a6691758f1b29f7edf"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_22:00:00",
+        "tamano_bytes": 33949289,
+        "sha256": "87c0b7abd77985c93b29336dd6b232e6c9721ec95e99c64e699f14104d64a51f"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-02_23:00:00",
+        "tamano_bytes": 33652163,
+        "sha256": "4a32550ab9b2c894e6d5ee6188103d8d5b44b0f66a86ab4827ec9321f30658d7"
+      },
+      {
+        "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/nudged/wrfout_d01_2026-12-03_00:00:00",
+        "tamano_bytes": 33134786,
+        "sha256": "73b75ad642e59d442e4e9cea07b79a9e1f2b89d6eeebd52a30e432fd6aa7e7d4"
+      }
+    ]
+  },
+  "csv_ecowitt": [
+    {
+      "ruta": "caso5/resultados/datos/ecowitt_historico_20261130.csv",
+      "tamano_bytes": 188519,
+      "sha256": "1f782e779ecb11a93fd84e7534e0a38ddcd13426eb6f48b2a2791acb241bb42c"
+    },
+    {
+      "ruta": "caso5/resultados/datos/ecowitt_historico_20261201.csv",
+      "tamano_bytes": 190617,
+      "sha256": "a7b0ad699799ce5934b0388fc1cb9d19409d424a2c373f07cbcc8ca4a3acee73"
+    },
+    {
+      "ruta": "caso5/resultados/datos/ecowitt_historico_20261201_ventana.csv",
+      "tamano_bytes": 390348,
+      "sha256": "3d27c90f6dc797b01dc54d87adf19bc992540f58c14549cede7d72f0b101f6a6"
+    },
+    {
+      "ruta": "caso5/resultados/datos/ecowitt_historico_20261202_ventana.csv",
+      "tamano_bytes": 404332,
+      "sha256": "23ff82baea6cbd5a01c5c9c179b1d167f285ee0a2f0fb936b5dccfabcff5dafc"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20251231.csv",
+      "tamano_bytes": 32707,
+      "sha256": "c2954829e900fd21e19c68a45cdca44f09470d0a0e2e76344204d5be4e270d6d"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20260101.csv",
+      "tamano_bytes": 28400,
+      "sha256": "bfa796696a9f3bb77171ddc5b4c6ec50c1d12d02272c1df94e8061558e3a2ca7"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20260101_ventana.csv",
+      "tamano_bytes": 60314,
+      "sha256": "51b76c0bab7456c55477954423b00df0a1609ffd883fb53878f1099075db29a3"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20260515.csv",
+      "tamano_bytes": 30936,
+      "sha256": "a3f829bd952cb7ff84ea70f30156e196a8e6ca23d898cf0001a71f89a2a9686c"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20260516.csv",
+      "tamano_bytes": 27703,
+      "sha256": "c6e824ee5b84f7fcfdf48dd8a6f10b336c6fd17a9ef250baf1dcdddde97405dc"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20260516_ventana.csv",
+      "tamano_bytes": 57864,
+      "sha256": "1381d45cfa85965c58df9341a3ff7cbf38a6795937b43547c01d28d69da88b48"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20260730.csv",
+      "tamano_bytes": 211931,
+      "sha256": "316de8b1c7d59806737144ffc6103e6945e80b43a479299291faa5d50c998f0d"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20260731.csv",
+      "tamano_bytes": 204054,
+      "sha256": "1cd93d16494604d49e8b1a39bd64ca9d0e4e0afd83c84cf2e2f9ac3dab9b455e"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20260731_ventana.csv",
+      "tamano_bytes": 426804,
+      "sha256": "a78a740bfb3ef9a74b081793e352398e14ae22365c3fc18e938b2c9cdbf4303b"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20260806.csv",
+      "tamano_bytes": 134786,
+      "sha256": "dc8654b710e5951de45621c12e9f7868ef92a75d8912ab69658954d837afb5ab"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20260923.csv",
+      "tamano_bytes": 187275,
+      "sha256": "c90f43ed8dcd18a2e559f6722b3b41627567b5c02a6d46966c09694b7aa37d26"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20260924.csv",
+      "tamano_bytes": 213343,
+      "sha256": "ad61cf145e127def09fbbb490479a9dbb08093d8e0fdd2e5506d170b6a188f48"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20260924_ventana.csv",
+      "tamano_bytes": 412646,
+      "sha256": "19ce39a7f8be66f4bb03f75eeb7ce72aabf710796761de96d81b297ba416c2b9"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20261130.csv",
+      "tamano_bytes": 188519,
+      "sha256": "1f782e779ecb11a93fd84e7534e0a38ddcd13426eb6f48b2a2791acb241bb42c"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20261201.csv",
+      "tamano_bytes": 190617,
+      "sha256": "a7b0ad699799ce5934b0388fc1cb9d19409d424a2c373f07cbcc8ca4a3acee73"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20261201_ventana.csv",
+      "tamano_bytes": 390348,
+      "sha256": "3d27c90f6dc797b01dc54d87adf19bc992540f58c14549cede7d72f0b101f6a6"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20261202.csv",
+      "tamano_bytes": 202079,
+      "sha256": "27e1bc386ccc93415685fbf54b9d98ca0b07781e298970cdb601f4ddae749a3a"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20261202_ventana.csv",
+      "tamano_bytes": 404332,
+      "sha256": "23ff82baea6cbd5a01c5c9c179b1d167f285ee0a2f0fb936b5dccfabcff5dafc"
+    },
+    {
+      "ruta": "data/raw/ecowitt_historico_20261203.csv",
+      "tamano_bytes": 209897,
+      "sha256": "bbb65cf78707ea58cb9324f25005dcb0cfe702c5ef3460e40eead7773ad71b97"
+    }
+  ],
+  "obs_flat_20261202": [
+    {
+      "ruta": "caso5/resultados/datos/obs_flat_20261202.json",
+      "tamano_bytes": 1215526,
+      "sha256": "da9c306096ae28ec040125d6da776a3567b5691fcd9c9b089d258be7f3d2cc60"
+    },
+    {
+      "ruta": "data/raw/obs_flat_20261202.json",
+      "tamano_bytes": 1215526,
+      "sha256": "da9c306096ae28ec040125d6da776a3567b5691fcd9c9b089d258be7f3d2cc60"
+    }
+  ],
+  "obs_domain101": [
+    {
+      "ruta": "caso5/resultados/A/input/OBS_DOMAIN101",
+      "tamano_bytes": 423741,
+      "sha256": "12b3329e35507642b8b198fa9dabca53fe917883d4af6a6dae88213af3881202"
+    },
+    {
+      "ruta": "caso5/resultados/B/input/OBS_DOMAIN101",
+      "tamano_bytes": 129876,
+      "sha256": "ec9e7e9e5f26ca8916b7f9c8bff224f16d09e1d9bb8f741653d0218c78e5c0f7"
+    },
+    {
+      "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km/input/OBS_DOMAIN101",
+      "tamano_bytes": 423741,
+      "sha256": "12b3329e35507642b8b198fa9dabca53fe917883d4af6a6dae88213af3881202"
+    },
+    {
+      "ruta": "outputs/runs/2026-12-02_0000z/caso5_frente__prod4km_tulum/input/OBS_DOMAIN101",
+      "tamano_bytes": 129876,
+      "sha256": "ec9e7e9e5f26ca8916b7f9c8bff224f16d09e1d9bb8f741653d0218c78e5c0f7"
+    }
+  ]
+}

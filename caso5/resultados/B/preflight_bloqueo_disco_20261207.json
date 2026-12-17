@@ -1,0 +1,9 @@
+{
+  "caso": "caso5_frente__prod4km",
+  "inicio": "2026-12-07T08:47:34",
+  "paso": "real",
+  "disco_libre_gb": 36.8,
+  "resultado": "fallo",
+  "motivo": "disco libre 36.8 GB < minimo 50 GB; liberar espacio antes de lanzar WRF",
+  "fin": "2026-12-07T08:47:34"
+}
