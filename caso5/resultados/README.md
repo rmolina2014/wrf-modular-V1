@@ -1,8 +1,9 @@
 # Resultados
 
-**Estado: COMPLETADO (17/12/2026).** Se ejecutaron WPS, `real.exe`, control C, nudged A y
-nudged B; pasaron validación +1 a +24 h, protocolo temporal y `compara_tulum.py`.
-`t0 = 2026-12-02 00 UTC`. Informe completo: `informe_final.md`.
+**Estado: COMPLETADO, CON HALLAZGO ABIERTO (actualizado 18/12/2026).** Se ejecutaron WPS,
+`real.exe`, control C, nudged A y nudged B; pasaron validación +1 a +24 h, protocolo temporal
+y `compara_tulum.py`. `t0 = 2026-12-02 00 UTC`. Informe completo: `informe_final.md`
+(sección 9: experimento de sensibilidad, respaldo de wrfout y contraste con imágenes).
 
 ## Contenido
 

@@ -1,7 +1,7 @@
 # Informe final — Caso 5 (Valle del Tulum, t0 = 02/12/2026 00 UTC)
 
 **Fecha del informe:** 17/12/2026
-**Estado:** **completado**. Se ejecutaron WPS, `real.exe`, control C, nudged A y nudged B;
+**Estado:** **completado, con hallazgo abierto**. Se ejecutaron WPS, `real.exe`, control C, nudged A y nudged B;
 pasaron la validación +1 a +24 h, el protocolo temporal y `compara_tulum.py`.
 
 ## 1. Rama, commit y corridas
@@ -115,6 +115,12 @@ está **en revisión (sección 7) y no se usa como argumento a favor de la asimi
   −5,7 °C frente a −6,2 °C) que A y B (2 h temprano, −11,5 y −9,2 °C). Los brazos con
   asimilación adelantan y exageran la caída: **está en revisión (sección 7) y no se usa
   como argumento a favor de la asimilación**.
+- A y B terminan la ventana asimilada más cerca de lo observado en ECOHUMUS (00 UTC:
+  A 23,3 °C, B 23,7 °C, obs. 22,6 °C; C 26,4 °C), pero en 7f se ve un desarrollo
+  convectivo (RAINNC de 8,5 a 10,8 mm en una hora en el punto de mayor diferencia,
+  ausente en C) cuya existencia no se pudo contrastar con observaciones. La mejora de
+  +1 a +24 h no se interpreta como evidencia de que la asimilación represente mejor
+  el frente.
 - La humedad empeora en +1 a +6 h en A y B, con n=6 y una sola estación.
 
 ## 6. Limitaciones
@@ -276,6 +282,13 @@ Hechos observados en este punto (sin atribución de causa):
   −6,29 °C; B−C: −6,21 y −6,07 °C) y `RAINNC` en el punto queda estacionaria en ~14,13 mm (A)
   y ~14,57 mm (B).
 
+Las estaciones ECOHUMUS, INTA_SANMARTIN y ULLUM_EMBALSE (UMEL) registraron **0 mm de
+lluvia el 01/12** (`caso5/resultados/analisis_0104.md`, tabla de resumen por estación).
+Ninguna estación observa exactamente el punto analizado (31,441° S, 68,484° O): las
+más cercanas del entorno son ECOHUMUS (−31,65, −68,30) y PUNTA_NEGRA, y el punto queda
+entre coberturas de superficie, sin un registro puntual de lluvia que permita confirmar
+o descartar el desarrollo convectivo simulado en A/B.
+
 Estos hechos son consistentes con una celda/estructura convectiva o de precipitación
 resuelta en A/B cerca de este punto, ausente en C en ese lugar y hora; **no alcanzan para
 atribuir causalmente** el adelanto de la caída en ECOHUMUS al nudging (se necesitaría un
@@ -306,16 +319,31 @@ Fuente: `caso5/resultados/A/namelist_nudged.input` y `caso5/resultados/B/namelis
 | `auxinput11_end_h` | 12 | Fin de lectura del archivo de obs (h) |
 | `gfdda_end_h` | 36 | Fin de grid-FDDA (h); parámetro presente aunque `grid_fdda=0` |
 
-**Presión:** no hay variable de presión/nudging de presión activada (`obs_nudge_p` no está
-configurado; solo viento, temperatura y humedad). La presión de superficie entra como
-observación en `OBS_DOMAIN101` pero no hay coeficiente de nudging de presión en esta
-configuración.
+**Presión:** no hay nudging de presión activado: la opción `obs_nudge_pstr` no está definida
+en el namelist y queda con su valor por defecto 0; solo se asimilan viento, temperatura y
+humedad. La presión de superficie entra como observación en `OBS_DOMAIN101` pero no tiene
+coeficiente de nudging en esta configuración.
 
-**Confirmación `gfdda_end_h` en casos 2–4 (namelists de corridas nudged, prod4km):**
-`outputs/runs/2026-01-01_0000z/caso2_calor__prod4km/nudged/namelist.input`,
-`outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km/nudged/namelist.input` y
-`outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km/nudged/namelist.input` tienen todos
-`gfdda_end_h = 36` y `grid_fdda = 0` (misma configuración FDDA que el Caso 5). El render
-del Caso 5 (`caso5/scripts/render_namelists_caso5.py`) fija `gfdda_end_h = 36` (el template
-base `config/namelist.input.template` tiene `gfdda_end_h = 12`, pero no es el usado por
+**Confirmación `gfdda_end_h` y `grid_fdda` en los casos 1 a 4 (namelists nudged, corridas
+prod4km):**
+
+| Caso | Namelist nudged | `grid_fdda` | `gfdda_end_h` |
+|---|---|---:|---:|
+| 1 | `outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km/nudged/namelist.input` | 0 | 36 |
+| 2 | `outputs/runs/2026-01-01_0000z/caso2_calor__prod4km/nudged/namelist.input` | 0 | 36 |
+| 3 | `outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km/nudged/namelist.input` | 0 | 36 |
+| 4 | `outputs/runs/2026-09-24_0000z/sanjuan_0924__prod4km/nudged/namelist.input` | 0 | 36 |
+
+Los cuatro tienen la misma configuración FDDA que el Caso 5. El render del Caso 5
+(`caso5/scripts/render_namelists_caso5.py`) fija `gfdda_end_h = 36` (el template base
+`config/namelist.input.template` tiene `gfdda_end_h = 12`, pero no es el usado por
 estas corridas).
+
+## 9. Pendientes
+
+- **Experimento de sensibilidad:** corridas de 12 h con B sin viento y B solo viento,
+  para separar la contribución de cada variable al adelanto de la caída en ECOHUMUS.
+- **Respaldo de wrfout en segundo medio:** pendiente de la definición del usuario;
+  no se movió ni borró ningún `wrfout`.
+- **Contraste con observaciones remotas:** comparar con imágenes satelitales o de radar
+  si hay disponibles para el 01/12 entre 18 y 21 UTC.
