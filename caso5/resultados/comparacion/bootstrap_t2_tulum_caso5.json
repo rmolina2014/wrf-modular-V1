@@ -1,0 +1,38 @@
+{
+  "variable": "t2",
+  "horizonte_h": [
+    1,
+    24
+  ],
+  "estaciones": [
+    "ECOHUMUS",
+    "INTA_POCITO",
+    "INTA_SANMARTIN"
+  ],
+  "n_obs": 51,
+  "n_obs_excluidas_nan": 2,
+  "n_bloques": 10,
+  "bloque": "estacion x tramo_6h",
+  "bloques": {
+    "ECOHUMUS|+1-6h": 6,
+    "ECOHUMUS|+7-12h": 6,
+    "INTA_POCITO|+7-12h": 4,
+    "INTA_SANMARTIN|+7-12h": 1,
+    "ECOHUMUS|+13-18h": 6,
+    "INTA_POCITO|+13-18h": 6,
+    "INTA_SANMARTIN|+13-18h": 4,
+    "ECOHUMUS|+19-24h": 6,
+    "INTA_SANMARTIN|+19-24h": 6,
+    "INTA_POCITO|+19-24h": 6
+  },
+  "n_bootstrap": 5000,
+  "seed": 55,
+  "ecm_a_C2": 9.12250565224502,
+  "ecm_b_C2": 9.584021879876579,
+  "diferencia_ecm_a_menos_b_C2": -0.46151622763156086,
+  "ic95_C2": [
+    -2.1471256614332206,
+    0.9688308525024136
+  ],
+  "nota": "IC95 por bootstrap de bloques (remuestreo con reemplazo de bloques estacion x tramo de 6 h; se excluyen pares con NaN)."
+}

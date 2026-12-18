@@ -40,7 +40,9 @@ nudged B; pasaron validación +1 a +24 h, protocolo temporal y `compara_tulum.py
 | `comparacion/in4dob_por_hora_caso5.csv` | Llamadas `IN4DOB` y `NSTA` por hora en A y B |
 | `comparacion/obs_por_estacion_hora_caso5.csv` | Bloques de 5 min por estación y hora en A y B |
 | `comparacion/mapa_diff_20261201_{19,20,21,22,23}Z.png` | Mapas A−C y B−C de T2 y viento a 10 m |
-| `informe_final.md` | Informe final del caso ejecutado, con la revisión de la caída de 5 °C |
+| `comparacion/bootstrap_t2_tulum_caso5.json` | Bootstrap por bloques de 6 h y estación sobre T2 +1–24 h (A vs B) |
+| `comparacion/diagnostico_7f_18a21.csv` | Diagnóstico de solo lectura de wrfout C/A/B, 18–21 UTC del 01/12 |
+| `informe_final.md` | Informe final del caso ejecutado, con la revisión de la caída de 5 °C, secciones 7f y 8 |
 
 Los `wrfout` no se copian; quedan en:
 

@@ -8,8 +8,8 @@ pasaron la validación +1 a +24 h, el protocolo temporal y `compara_tulum.py`.
 
 - Rama: `prod4km`.
 - Commit de partida: `5f6490f20303aa90aca01a6d026c5da5afad7fd0`.
-- Commit con los resultados: `4d96d5249d6e316af8d07df5114b66e91e921723` (commit de la
-  ejecución; esta revisión queda registrada en el historial de Git).
+- Commit con evidencia y revisión de la caída de 5 °C: `2c7751c` (`Completar evidencia y revision de la caida de 5 C del caso 5`).
+- Commit con los resultados de ejecución: `4d96d5249d6e316af8d07df5114b66e91e921723` (esta revisión queda registrada en el historial de Git).
 - Caso oficial: `caso5_frente`, fecha 2026-12-02, t0 2026-12-02 00 UTC, evento
   `frente_viento_sur`.
 - Insumos previos:
@@ -104,11 +104,15 @@ está **en revisión (sección 7) y no se usa como argumento a favor de la asimi
 
 - A y B mejoran al control en temperatura (+14,7 % a +16,8 %), viento y humedad en
   +1 a +24 h, con efecto parecido.
-- La diferencia entre A y B (0,08 °C en T2, 0,11 puntos en HR) es menor que lo que
-  distinguiría el ruido con 51 comparaciones seriadas de 3 estaciones: **no se puede
-  afirmar que A sea mejor que B**.
+- La diferencia entre A y B (0,08 °C en T2, 0,11 puntos en HR) no es distinguible del
+  ruido con este muestreo: un bootstrap por bloques (estación × tramo de 6 h, 5.000
+  remuestreos, semilla 55) sobre T2 +1–24 h (errores_largo.csv de A y B, n=51 pares
+  válidos) da una diferencia de ECM (A−B) de −0,46 °C², IC95 % [−2,15; +0,97], que
+  incluye 0 (**no se puede afirmar que A sea mejor que B**). Script:
+  `caso5/scripts/bootstrap_A_vs_B.py`; resultado:
+  `caso5/resultados/comparacion/bootstrap_t2_tulum_caso5.json`.
 - En la hora de caída de 5 °C, el control queda más cerca de la observada (1 h tarde,
-  −5,7 °C frente a −6,2 °C) que A y B (2 h temprano, −11,4 y −9,1 °C). Los brazos con
+  −5,7 °C frente a −6,2 °C) que A y B (2 h temprano, −11,5 y −9,2 °C). Los brazos con
   asimilación adelantan y exageran la caída: **está en revisión (sección 7) y no se usa
   como argumento a favor de la asimilación**.
 - La humedad empeora en +1 a +6 h en A y B, con n=6 y una sola estación.
@@ -162,13 +166,40 @@ Serie completa: `caso5/resultados/comparacion/serie_t2_ecohumus_caso5.csv`.
 
 Detalle en `caso5/resultados/comparacion/caida_5c_ecohumus_caso5.json`.
 
-### 7c. Mapas guardados
+### 7c. Mapas guardados (lectura visual)
 
 En `caso5/resultados/comparacion/`: `mapa_diff_20261201_19Z.png`, `_20Z.png`, `_21Z.png`,
 `_22Z.png` y `_23Z.png`. Cada uno tiene cuatro paneles: A−C de T2, B−C de T2, A−C de viento
 a 10 m y B−C de viento a 10 m; círculos = estaciones asimiladas (8 en A, 3 en B), estrella
 amarilla = ECOHUMUS. Se verificó que los PNG son válidos y no están vacíos (1500×2250 px,
-desvío de color 34–37); en esta sesión no se pudo hacer inspección visual adicional.
+desvío de color 34–37). La descripción siguiente es una **lectura visual** de esos mapas
+(valores tomados de los campos graficados en los mismos wrfout):
+
+- **19Z:** en A la anomalía fría de T2 ya es fuerte pero se ubica al norte/oeste del Tulum
+  (mínimo ΔT2 A−C ≈ −17,8 °C cerca de 31,44°S, 68,48°O; en el punto de ECOHUMUS apenas
+  −0,12 °C). En B aparece un núcleo frío local más cercano al Tulum (ΔT2 en ECOHUMUS
+  −2,53 °C; mínimo ≈ −18,3 °C cerca de 31,55°S, 68,44°O) con extensión fría acotada
+  (≈31,3–32,6°S). Las diferencias de viento a 10 m muestran un reforzamiento del flujo
+  (Δ|V10| hasta ~+25 m/s en A y ~+19 m/s en B, con sectores de debilitamiento hasta
+  −11/−7 m/s).
+- **20Z:** la anomalía fría se consolida sobre el Tulum en ambos brazos (ΔT2 en ECOHUMUS
+  ≈ −11,4 °C en A y B; mínimo ≈ −16,7/−17,6 °C cerca de 31,84°S, 68,27°O). La estructura
+  fría se extiende hacia el sur (~33,7–33,8°S). El contraste de viento es máximo
+  (Δ|V10| entre ~−16 y +28/+30 m/s), con un patrón de cambio de flujo sobre el valle.
+- **21Z:** el núcleo frío se desplaza y estira hacia el sur/sureste (mínimo ≈ −15,9/−15,6 °C
+  cerca de 32,27°S, 68,09–68,14°O; en ECOHUMUS −9,7/−8,7 °C). La anomalía fría abarca
+  ~30,8–33,2°S. Las diferencias de viento se mantienen fuertes (Δ|V10| ~−15 a +19/+21 m/s).
+- **22Z:** la anomalía se debilita y fragmenta; en A el mínimo queda más al norte/este
+  (≈ −13,5 °C en 30,48°S, 66,78°O) mientras en B queda más cerca del valle
+  (≈ −12,9 °C en 31,65°S, 67,60°O). En ECOHUMUS queda en −6,0/−6,4 °C. Persisten
+  diferencias de viento de ambos signos (Δ|V10| ~−17 a +21 m/s).
+- **23Z:** la anomalía fría remanente se ubica al sur/sureste del valle (mínimos ≈ −11,9 °C
+  en 30,38°S, 67,04°O para A y ≈ −10,1 °C en 32,76°S, 67,27°O para B; en ECOHUMUS
+  −5,9 °C en A y −2,6 °C en B). La estructura fría se extiende hacia el sur hasta ~33,1°S.
+  El campo de viento muestra diferencias de hasta ~−20/+20 m/s.
+
+Estas magnitudes y posiciones salen de los campos T2/U10/V10 de los wrfout (misma grilla
+que los mapas); no implican por sí mismas una causa del adelanto.
 
 ### 7d. Observaciones leídas por WRF entre 18 y 23 UTC
 
@@ -210,3 +241,81 @@ adelanto, pero **no hay evidencia suficiente para afirmar una causa**. Para atri
 falta un experimento de sensibilidad (por ejemplo, asimilar solo ECOHUMUS o desactivar una
 variable). El punto queda en revisión y **el adelanto no se usa como argumento a favor de la
 asimilación**: la evaluación de A y B se apoya en el RMSE +1 a +24 h.
+
+### 7f. Diagnóstico de solo lectura de wrfout (C/A/B, 18–21 UTC)
+
+Diagnóstico de **solo lectura** de los wrfout (sin lanzar WRF). Se inspeccionó el punto de
+grilla de mayor |ΔT2(A−C)| a las 19 UTC: `(j=90, i=92)`, lat −31,441°, lon −68,484°
+(al norte/oeste de ECOHUMUS). Variables: lluvia acumulada `RAINNC` (máximo del dominio y
+valor en el punto), máximo de |w| en la columna del punto y en el dominio, máximo de
+`QCLOUD` en la columna del punto y en el dominio, y T2/viento a 10 m en el punto.
+Fuente: `caso5/resultados/comparacion/diagnostico_7f_18a21.csv`, generado por
+`caso5/scripts/diagnostico_7f_caso5.py` (solo lectura de wrfout).
+
+| Hora UTC | T2 C (°C) | T2 A (°C) | T2 B (°C) | V10 C (m/s, dir°) | V10 A (m/s, dir°) | V10 B (m/s, dir°) | RAINNC pt C/A/B (mm) | RAINNC máx dom C/A/B (mm) | |w| máx col pt C/A/B (m/s) | |w| máx dom C/A/B (m/s) | QCLOUD máx col pt C/A/B (g/kg) | QCLOUD máx dom C/A/B (g/kg) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 18:00 | 34,46 | 33,23 | 33,03 | 4,14 (138°) | 4,98 (126°) | 3,96 (105°) | 0,00 / 0,00 / 0,00 | 16,84 / 17,83 / 17,77 | 0,27 / 0,84 / 1,30 | 17,46 / 18,33 / 17,64 | 0,00 / 0,31 / 0,38 | 3,19 / 3,56 / 3,14 |
+| 19:00 | 34,85 | 17,10 | 18,66 | 4,34 (146°) | 14,40 (311°) | 13,22 (157°) | 0,00 / 8,52 / 10,82 | 21,24 / 30,52 / 21,49 | 0,35 / 6,69 / 1,50 | 25,40 / 39,33 / 33,25 | 0,00 / 0,35 / 0,00 | 3,05 / 3,40 / 3,72 |
+| 20:00 | 35,20 | 24,19 | 28,99 | 5,82 (160°) | 8,42 (141°) | 0,84 (32°) | 0,00 / 14,13 / 14,57 | 27,02 / 31,38 / 27,63 | 1,07 / 1,81 / 0,82 | 22,52 / 25,80 / 32,32 | 0,00 / 0,00 / 0,00 | 2,96 / 3,51 / 3,69 |
+| 21:00 | 34,49 | 28,20 | 28,42 | 3,86 (148°) | 4,34 (182°) | 7,06 (168°) | 0,00 / 14,13 / 14,57 | 29,28 / 47,91 / 43,21 | 0,68 / 0,77 / 0,37 | 26,71 / 28,67 / 21,54 | 0,00 / 0,37 / 0,00 | 3,60 / 3,38 / 3,75 |
+
+Hechos observados en este punto (sin atribución de causa):
+
+- A las 19 UTC el punto muestra un enfriamiento muy fuerte en A y B (−17,75 °C y −16,19 °C
+  respecto de C en T2) y, simultáneamente, `RAINNC` acumulada en el punto pasa de ~0 mm en C
+  a 8,52 mm (A) y 10,82 mm (B), mientras C sigue en 0,00 mm en ese punto.
+- A las 19 UTC el viento a 10 m en el punto cambia respecto de C (C: 4,34 m/s de 146°; A:
+  14,40 m/s de 311°; B: 13,22 m/s de 157°) y el máximo de |w| en la columna del punto sube
+  (C 0,35 m/s; A 6,69 m/s; B 1,50 m/s). El máximo de |w| en el dominio también es mayor en A/B
+  (39,33 / 33,25 m/s) que en C (25,40 m/s) a esa hora.
+- `QCLOUD` máximo en la columna del punto es 0 en C en 18–21 UTC, y toma valores pequeños
+  pero no nulos en A/B en algunos pasos (p. ej. 0,31–0,38 g/kg a las 18 UTC; 0,35 g/kg en A a
+  las 19 UTC; 0,37 g/kg en A a las 21 UTC). El máximo de `QCLOUD` en el dominio es del mismo
+  orden en los tres brazos (~3,0–3,8 g/kg).
+- A las 20–21 UTC la diferencia de T2 en el punto se reduce respecto de 19 UTC (A−C: −11,01 y
+  −6,29 °C; B−C: −6,21 y −6,07 °C) y `RAINNC` en el punto queda estacionaria en ~14,13 mm (A)
+  y ~14,57 mm (B).
+
+Estos hechos son consistentes con una celda/estructura convectiva o de precipitación
+resuelta en A/B cerca de este punto, ausente en C en ese lugar y hora; **no alcanzan para
+atribuir causalmente** el adelanto de la caída en ECOHUMUS al nudging (se necesitaría un
+experimento de sensibilidad dedicado).
+
+## 8. Configuración del nudging
+
+Configuración usada en los brazos con asimilación (A y B; C tiene `obs_nudge_opt=0`).
+Fuente: `caso5/resultados/A/namelist_nudged.input` y `caso5/resultados/B/namelist_nudged.input`
+(idénticos en la sección `&fdda`).
+
+| Parámetro | Valor | Significado práctico |
+|---|---:|---|
+| `obs_nudge_opt` | 1 | Nudging por observaciones activado (dominio d01) |
+| `grid_fdda` | 0 | Sin análisis nudging de grilla |
+| `obs_nudge_wind` / `temp` / `mois` | 1 / 1 / 1 | Se asimilan viento, temperatura y humedad |
+| `obs_coef_wind` / `temp` / `mois` | 0.0001 / 0.0001 / 0.0001 | Coeficiente de relajación (s⁻¹) |
+| `obs_rinxy` | 50.0 | Radio de influencia horizontal (km) |
+| `obs_twindo` | 1.0 | Semiventana temporal (h; ventana total ±1 h alrededor de la hora de la obs) |
+| `obs_sfcfacr` / `obs_sfcfact` | 2.0 / 1.0 | Factor de escala de superficie (radio/tiempo) |
+| `obs_no_pbl_nudge_uv/t/q` | 0 / 0 / 0 | Se permite nudging también dentro de la PBL |
+| `obs_ionf` | 1 | Frecuencia de ingreso de obs (cada paso de obs) |
+| `obs_npfi` | 30 | Pasos de inyección por obs |
+| `obs_ipf_in4dob` | .true. | Uso de `IN4DOB` para ingestión |
+| `max_obs` / `obs_prt_max` | 10000 / 100 | Límite de obs y de impresión |
+| `fdda_end` | 720 | Fin del nudging (min), = 12 h de asimilación |
+| `auxinput11_interval_m` | 30 | Intervalo de lectura de `OBS_DOMAIN101` (min) |
+| `auxinput11_end_h` | 12 | Fin de lectura del archivo de obs (h) |
+| `gfdda_end_h` | 36 | Fin de grid-FDDA (h); parámetro presente aunque `grid_fdda=0` |
+
+**Presión:** no hay variable de presión/nudging de presión activada (`obs_nudge_p` no está
+configurado; solo viento, temperatura y humedad). La presión de superficie entra como
+observación en `OBS_DOMAIN101` pero no hay coeficiente de nudging de presión en esta
+configuración.
+
+**Confirmación `gfdda_end_h` en casos 2–4 (namelists de corridas nudged, prod4km):**
+`outputs/runs/2026-01-01_0000z/caso2_calor__prod4km/nudged/namelist.input`,
+`outputs/runs/2026-05-16_0000z/caso3_frentefrio__prod4km/nudged/namelist.input` y
+`outputs/runs/2026-07-31_0000z/caso1_zonda__prod4km/nudged/namelist.input` tienen todos
+`gfdda_end_h = 36` y `grid_fdda = 0` (misma configuración FDDA que el Caso 5). El render
+del Caso 5 (`caso5/scripts/render_namelists_caso5.py`) fija `gfdda_end_h = 36` (el template
+base `config/namelist.input.template` tiene `gfdda_end_h = 12`, pero no es el usado por
+estas corridas).
